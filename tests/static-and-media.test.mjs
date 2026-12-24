@@ -47,10 +47,10 @@ if (process.env.MOTION === "reduce") {
   ok("no fields ask for name, birth date, health number, email, weight, BMI or insurer", !/<(input|textarea|select)[^>]*(name|id)="[^"]*(email|dob|birth|phn|weight|bmi|insurer|fullname|first|last-name)/i.test(allText) && !/type="email"|type="tel"|type="date"/.test(allText));
 
   // --- Video component: available + file missing -> removed; available + file present -> player
-  await p.send("Page.addScriptToEvaluateOnNewDocument", { source: `let __v; Object.defineProperty(window,'RBS_VIDEOS',{configurable:true,get(){return __v},set(x){const v=x.items['beyond-a-smaller-stomach']; v.available=true; v.transcript=['Test transcript paragraph.']; __v=x}});` });
-  await p.goto("last-resort.html");
+  await p.send("Page.addScriptToEvaluateOnNewDocument", { source: `let __v; Object.defineProperty(window,'RBS_VIDEOS',{configurable:true,get(){return __v},set(x){const v=x.items['overlapping-biology']; v.available=true; v.transcript=['Test transcript paragraph.']; __v=x}});` });
+  await p.goto("overlapping-biology.html");
   const v = await p.eval(`(()=>{const s=document.querySelector('[data-video]');const el=s.querySelector('video');return el&&{controls:el.controls,preload:el.preload,autoplay:el.autoplay,track:s.querySelector('track')?.getAttribute('src'),kind:s.querySelector('track')?.kind,src:s.querySelector('source').getAttribute('src'),tr:!!s.querySelector('details'),ratio:getComputedStyle(s.querySelector('.video-frame')).aspectRatio}})()`);
-  ok("video: when marked available -> native controls, preload none, no autoplay, captions track, transcript, 16:9", v && v.controls && v.preload === "none" && !v.autoplay && v.track.endsWith("beyond-a-smaller-stomach.vtt") && v.kind === "captions" && v.src === "assets/videos/bariatric-education/beyond-a-smaller-stomach.mp4" && v.tr && v.ratio === "16 / 9", JSON.stringify(v));
+  ok("video: when marked available -> native controls, preload none, no autoplay, captions track, transcript, 16:9", v && v.controls && v.preload === "none" && !v.autoplay && v.track.endsWith("overlapping-biology.vtt") && v.kind === "captions" && v.src === "assets/videos/bariatric-education/overlapping-biology.mp4" && v.tr && v.ratio === "16 / 9", JSON.stringify(v));
   ok("video: nothing requested before play (no preloading)", !p.requests().some(r => r.includes(".mp4")));
   await p.eval(`document.querySelector('video').load()`); await new Promise(r => setTimeout(r, 800));
   ok("video: marked available but file missing -> player removed, no dead control", await p.eval(`document.querySelector('[data-video]').childElementCount===0 && getComputedStyle(document.querySelector('[data-video]')).display==='none'`));
@@ -63,7 +63,7 @@ if (process.env.MOTION === "reduce") {
   const pdf = await p.send("Page.printToPDF", { printBackground: true });
   (await import("node:fs")).writeFileSync("tests/output/notes-print.pdf", Buffer.from(pdf.data, "base64"));
   await p.send("Emulation.setEmulatedMedia", { media: "" });
-  ok("console: no unexpected errors", p.errors().filter(e => !e.includes("beyond-a-smaller-stomach.mp4") && !e.includes("404")).length === 0, p.errors().join("\n"));
+  ok("console: no unexpected errors", p.errors().filter(e => !e.includes("overlapping-biology.mp4") && !e.includes("404")).length === 0, p.errors().join("\n"));
 }
 console.log(`\n${pass} passed, ${fail} failed`);
 p.close();

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>Beyond a Smaller Stomach</title>
+<style>
+  :root {
+    --bg: #f7f9fd;
+    --surface: #ffffff;
+    --ink: #16302f;
+    --muted: #41595a;
+    --line: #d5dbee;
+    --teal: #0a7f7a;
+    --aqua: #1eeee7;
+    --lav: #d9e0f8;
+    --coral: #ff6b4a;
+    --sun: #ffb703;
+    --pink: #e0468f;
+    --violet: #7a5cf0;
+    --green: #2fb673;
+    --serif: ui-serif, Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); }
+  #root {
+    position: relative; width: 1920px; height: 1080px; overflow: hidden;
+    background:
+      radial-gradient(900px 700px at 4% 0%, #c9fbf8 0%, transparent 62%),
+      radial-gradient(800px 640px at 100% 4%, #ffe6b8 0%, transparent 60%),
+      radial-gradient(900px 700px at 96% 100%, #e3d9ff 0%, transparent 60%),
+      radial-gradient(760px 600px at 0% 100%, #ffd9e8 0%, transparent 60%),
+      var(--bg);
+    color: var(--ink); font-family: var(--sans);
+  }
+  .clip { position: absolute; inset: 0; }
+  h1, h2 { font-family: var(--serif); font-weight: 600; margin: 0; letter-spacing: -0.01em; }
+  p { margin: 0; }
+
+  /* Floating colour shapes (always present, drift slowly) */
+  .orb { position: absolute; border-radius: 50%; opacity: 0.85; }
+  #orb1 { left: 26px; top: 24px; width: 120px; height: 120px; background: var(--sun); }
+  #orb2 { left: 1660px; top: 150px; width: 84px; height: 84px; background: var(--pink); }
+  #orb3 { left: 1730px; top: 840px; width: 140px; height: 140px; background: var(--aqua); }
+  #orb4 { left: 24px; top: 962px; width: 96px; height: 96px; background: var(--violet); }
+  #orb5 { left: 930px; top: 60px; width: 56px; height: 56px; background: var(--green); }
+  #orb6 { left: 1000px; top: 980px; width: 64px; height: 64px; background: var(--coral); }
+
+  /* Title */
+  #s-title, #s-close { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 200px; }
+  #s-title .eyebrow { font-size: 40px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+  #s-title h1 { font-size: 140px; line-height: 1.05; margin-top: 36px; }
+  #s-title h1 span { color: var(--teal); }
+  #title-rule { width: 420px; height: 12px; border-radius: 6px; margin-top: 56px; background: linear-gradient(90deg, var(--coral), var(--sun), var(--green), var(--aqua), var(--violet), var(--pink)); }
+  #title-sub { font-size: 56px; color: var(--muted); margin-top: 52px; }
+
+  /* Diagram card */
+  #card {
+    position: absolute; left: 100px; top: 150px; width: 840px; height: 800px;
+    background: var(--surface); border: 2px solid var(--line); border-radius: 48px;
+    box-shadow: 0 30px 70px rgb(22 48 47 / 0.12);
+  }
+  #card svg { position: absolute; left: 30px; top: 12px; width: 780px; height: 776px; }
+  #card text { font-family: var(--sans); font-weight: 700; font-size: 24px; fill: var(--ink); }
+  .out { fill: none; stroke: var(--ink); stroke-linecap: round; stroke-linejoin: round; }
+  .in { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .organ { stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; }
+  .fold { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; }
+  #sig-path { fill: none; stroke: var(--teal); stroke-width: 3; stroke-dasharray: 2 9; stroke-linecap: round; }
+  #bracket { fill: none; stroke: var(--coral); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+  #size-lbl { fill: #b23a1e; }
+  #sig-lbl { fill: var(--teal); }
+
+  /* Text panels */
+  .panel { position: absolute; left: 1020px; top: 150px; width: 800px; height: 800px; display: flex; flex-direction: column; justify-content: center; }
+  .step { font-size: 36px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+  .panel h2 { font-size: 84px; line-height: 1.08; margin-top: 22px; }
+  .panel .body { font-size: 50px; line-height: 1.32; color: var(--muted); margin-top: 34px; }
+  .chip { align-self: flex-start; font-size: 46px; font-weight: 700; line-height: 1; padding: 26px 40px; border-radius: 60px; margin-top: 44px; background: #ffe3a1; color: #5c3d00; }
+  .tiles { display: grid; gap: 22px; margin-top: 44px; }
+  .tile { display: flex; align-items: center; gap: 28px; font-size: 54px; font-weight: 700; line-height: 1; padding: 30px 38px; border-radius: 36px; color: #fff; }
+  .tile i { flex: none; width: 54px; height: 54px; border-radius: 50%; background: rgb(255 255 255 / 0.9); }
+  #t1 { background: #d9482b; }
+  #t2 { background: #6243e0; }
+  #t3 { background: #1c8a55; }
+
+  /* Closing */
+  #s-close h2 { font-size: 128px; line-height: 1.1; }
+  #close-2 { font-family: var(--serif); font-weight: 600; font-size: 84px; line-height: 1.15; color: var(--teal); margin-top: 40px; }
+  #close-rule { width: 420px; height: 12px; border-radius: 6px; margin-top: 60px; background: linear-gradient(90deg, var(--coral), var(--sun), var(--green), var(--aqua), var(--violet), var(--pink)); }
+  #close-3 { font-size: 44px; color: var(--muted); margin-top: 56px; }
+  #close-4 { font-size: 40px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); margin-top: 26px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-start="0" data-duration="45" data-width="1920" data-height="1080">
+
+  <!-- Background shapes -->
+  <div id="s-bg" class="clip" data-start="0" data-duration="45" data-track-index="0">
+    <div class="orb" id="orb1"></div><div class="orb" id="orb2"></div><div class="orb" id="orb3"></div>
+    <div class="orb" id="orb4"></div><div class="orb" id="orb5"></div><div class="orb" id="orb6"></div>
+  </div>
+
+  <!-- Scene 1: title -->
+  <section id="s-title" class="clip" data-start="0" data-duration="6" data-track-index="1">
+    <p class="eyebrow">Rethinking Bariatric Surgery</p>
+    <h1>Beyond a <span>Smaller Stomach</span></h1>
+    <div id="title-rule"></div>
+    <p id="title-sub">A new way to understand an established treatment</p>
+  </section>
+
+  <!-- Diagram stage -->
+  <section id="s-stage" class="clip" data-start="6" data-duration="31" data-track-index="1">
+    <div id="card">
+      <svg viewBox="0 0 416 424" aria-hidden="true">
+        <defs>
+          <linearGradient id="g-stomach" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset="1" stop-color="#ff7fa8"/></linearGradient>
+          <linearGradient id="g-brain" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cdbfff"/><stop offset="1" stop-color="#8fd3ff"/></linearGradient>
+        </defs>
+        <circle id="brain-glow" cx="184" cy="66" r="58" fill="#1eeee7" opacity="0"/>
+        <g id="brain">
+          <path class="organ" fill="url(#g-brain)" d="M130 70 C122 40 150 22 178 30 C196 16 232 24 236 48 C254 56 252 86 232 92 C226 104 200 108 186 100 C168 110 136 100 130 70 Z"/>
+          <path class="fold" d="M178 30 C172 50 190 60 184 76 M150 60 C160 56 166 64 160 72 M206 46 C214 54 208 66 218 70 M190 101 L188 118"/>
+          <text x="106" y="72" text-anchor="end">Brain</text>
+        </g>
+        <g transform="translate(20 128) scale(0.72)">
+          <g id="gut">
+            <path class="out" stroke-width="22" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L236 296 C262 296 262 330 236 330 L92 330 C66 330 66 362 92 362 L250 362"/>
+            <path class="in" stroke="#ffd166" stroke-width="17" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L236 296 C262 296 262 330 236 330 L92 330 C66 330 66 362 92 362 L250 362"/>
+          </g>
+          <path class="out" stroke-width="22" d="M140 16 L140 94"/>
+          <path class="in" stroke="#ffb199" stroke-width="17" d="M140 16 L140 94"/>
+          <path class="organ" stroke-width="3.5" fill="url(#g-stomach)" d="M151 92 C151 70 175 56 200 58 C240 60 264 98 262 146 C260 198 220 240 166 242 C140 243 116 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+        </g>
+        <text x="98" y="222" text-anchor="end">Stomach</text>
+        <g id="gut-lbl"><text x="128" y="418" text-anchor="middle">Small intestine</text></g>
+        <g id="size">
+          <path id="bracket" d="M222 168 L236 168 L236 304 L222 304"/>
+          <text id="size-lbl" x="248" y="244">Size</text>
+        </g>
+        <g id="signals">
+          <path id="sig-path" d="M222 352 C340 330 345 150 238 86"/>
+          <path d="M232 80 L250 82 L240 97 Z" fill="#0a7f7a"/>
+          <text id="sig-lbl" x="372" y="236" text-anchor="middle">Signals</text>
+          <circle class="dot" r="9" fill="#0bb5ad" opacity="0"/>
+          <circle class="dot" r="9" fill="#ffb703" opacity="0"/>
+          <circle class="dot" r="9" fill="#e0468f" opacity="0"/>
+          <circle class="dot" r="9" fill="#7a5cf0" opacity="0"/>
+          <circle class="dot" r="9" fill="#ff6b4a" opacity="0"/>
+          <circle class="dot" r="9" fill="#2fb673" opacity="0"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Scene 2: the old explanation -->
+  <section id="p2" class="clip panel" data-start="6" data-duration="8.5" data-track-index="2">
+    <p class="step">The old explanation</p>
+    <h2>A smaller stomach holds less food.</h2>
+    <p class="body" id="p2-body">That is part of the story.</p>
+    <p class="chip" id="p2-chip">But not all of it</p>
+  </section>
+
+  <!-- Scene 3: signals -->
+  <section id="p3" class="clip panel" data-start="14.5" data-duration="13.5" data-track-index="3">
+    <p class="step">What we know now</p>
+    <h2>Surgery also changes the conversation between gut and brain.</h2>
+    <p class="body" id="p3-body">Hormone signals from the digestive system travel to the brain.</p>
+  </section>
+
+  <!-- Scene 4: what the signals do -->
+  <section id="p4" class="clip panel" data-start="28" data-duration="9" data-track-index="2">
+    <p class="step">Why it matters</p>
+    <h2>These signals help regulate</h2>
+    <div class="tiles">
+      <p class="tile" id="t1"><i></i>Appetite</p>
+      <p class="tile" id="t2"><i></i>Fullness</p>
+      <p class="tile" id="t3"><i></i>Metabolic health</p>
+    </div>
+  </section>
+
+  <!-- Scene 5: closing -->
+  <section id="s-close" class="clip" data-start="37" data-duration="8" data-track-index="1">
+    <h2 id="close-1">Surgery is a treatment.</h2>
+    <p id="close-2">Not a measure of how hard someone has tried.</p>
+    <div id="close-rule"></div>
+    <p id="close-3">General education. Not a substitute for individual medical advice.</p>
+    <p id="close-4">Cortina Weight Medicine</p>
+  </section>
+</div>
+
+<script src="gsap.min.js"></script>
+<script>
+  (function () {
+    var tl = gsap.timeline({ paused: true });
+    var rise = function (sel, t, d) {
+      tl.fromTo(sel, { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: d || 0.7, ease: "power2.out" }, t);
+    };
+    var fade = function (sel, t) {
+      tl.to(sel, { opacity: 0, duration: 0.5, ease: "power1.in" }, t);
+    };
+    var pop = function (sel, t) {
+      tl.fromTo(sel, { opacity: 0, scale: 0.8, x: 40 }, { opacity: 1, scale: 1, x: 0, duration: 0.6, ease: "back.out(1.6)" }, t);
+    };
+
+    // Background shapes drift gently for the whole film
+    var drift = [[40, -30], [-36, 44], [-44, -36], [36, -40], [30, 34], [-30, -28]];
+    for (var i = 0; i < 6; i++) {
+      tl.fromTo("#orb" + (i + 1), { x: 0, y: 0, scale: 0.9 }, { x: drift[i][0], y: drift[i][1], scale: 1.1, duration: 45, ease: "sine.inOut" }, 0);
+    }
+
+    // Title (0 to 6): readable on the very first frame
+    tl.fromTo("#title-rule", { scaleX: 0 }, { scaleX: 1, duration: 1, ease: "power2.out" }, 0.3);
+    rise("#title-sub", 0.9);
+    fade("#s-title", 5.5);
+
+    // The old explanation (6 to 14.5): stomach and its size only
+    tl.set(["#brain", "#gut", "#gut-lbl", "#signals", "#brain-glow"], { opacity: 0 }, 0);
+    tl.fromTo("#card", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 6);
+    rise("#p2", 6.3);
+    tl.fromTo("#size", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 7.2);
+    rise("#p2-body", 9.2);
+    pop("#p2-chip", 11.2);
+    fade("#size", 13.6);
+    fade("#p2", 14);
+
+    // What we know now (14.5 to 28): the picture widens to gut and brain
+    rise("#p3", 14.6);
+    tl.to(["#gut", "#gut-lbl"], { opacity: 1, duration: 0.9, ease: "power2.out" }, 14.8);
+    tl.to("#brain", { opacity: 1, duration: 0.9, ease: "power2.out" }, 15.4);
+    tl.to("#signals", { opacity: 1, duration: 0.8 }, 16.2);
+    rise("#p3-body", 19);
+
+    // Colourful signal dots travel from the intestine to the brain
+    var path = document.getElementById("sig-path");
+    var len = path.getTotalLength();
+    var dots = document.querySelectorAll(".dot");
+    for (var d = 0; d < dots.length; d++) {
+      (function (dot, n) {
+        var proxy = { p: 0 };
+        var place = function () {
+          var pt = path.getPointAtLength(proxy.p * len);
+          dot.setAttribute("cx", pt.x);
+          dot.setAttribute("cy", pt.y);
+          dot.setAttribute("opacity", Math.max(0, Math.min(1, proxy.p * 8, (1 - proxy.p) * 8)));
+        };
+        tl.to(proxy, { p: 1, duration: 3.2, ease: "none", repeat: 5, onUpdate: place }, 16.8 + n * 0.53);
+      })(dots[d], d);
+    }
+    // The brain lights up as signals arrive
+    tl.to("#brain-glow", { opacity: 0.55, scale: 1.12, transformOrigin: "50% 50%", duration: 0.9, ease: "sine.inOut", repeat: 17, yoyo: true }, 19.6);
+    fade("#p3", 27.5);
+
+    // Why it matters (28 to 37)
+    rise("#p4", 28.1);
+    pop("#t1", 29.2);
+    pop("#t2", 30.4);
+    pop("#t3", 31.6);
+    fade("#p4", 36.4);
+    fade("#s-stage", 36.4);
+
+    // Closing (37 to 45)
+    rise("#close-1", 37.1);
+    rise("#close-2", 38.3);
+    tl.fromTo("#close-rule", { scaleX: 0 }, { scaleX: 1, duration: 1, ease: "power2.out" }, 39.3);
+    rise("#close-3", 40.4);
+    rise("#close-4", 41.2);
+
+    // Hold the last frame so the timeline lasts the full 45 seconds
+    tl.to("#s-close", { opacity: 1, duration: 0.01 }, 44.99);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["root"] = tl;
+  })();
+</script>
+</body>
+</html>

@@ -14,10 +14,16 @@ window.RBS_VIDEOS = {
   items: {
     "beyond-a-smaller-stomach": {
       title: "Beyond a Smaller Stomach",
-      caption: "How the understanding of bariatric surgery has changed. About 45 seconds.",
-      available: false,
-      poster: false,
-      transcript: []
+      caption: "How the understanding of bariatric surgery has changed. 45 seconds, no sound.",
+      available: true,
+      poster: true,
+      transcript: [
+        "This animation has no sound. It opens with the title: Beyond a Smaller Stomach. A new way to understand an established treatment.",
+        "A drawing of a stomach appears with a bracket marking its size. The old explanation: a smaller stomach holds less food. That is part of the story, but not all of it.",
+        "The picture widens to show the small intestine and the brain. Coloured dots travel along a dotted line from the intestine up to the brain. What we know now: surgery also changes the conversation between gut and brain. Hormone signals from the digestive system travel to the brain.",
+        "Three tiles appear. These signals help regulate appetite, fullness and metabolic health.",
+        "The animation ends with: Surgery is a treatment. Not a measure of how hard someone has tried. General education. Not a substitute for individual medical advice."
+      ]
     },
     "gut-brain-conversation": {
       title: "The Gut–Brain Conversation",

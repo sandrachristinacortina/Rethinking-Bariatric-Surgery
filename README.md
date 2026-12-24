@@ -21,6 +21,7 @@ A patient education resource from Cortina Weight Medicine. It helps adults who a
 | `assets/course.js` | Progress, estimator, decision aid and video player |
 | `assets/videos.js` | Settings for the five videos (the only file to edit when a video is ready) |
 | `assets/videos/bariatric-education/` | Where video, caption and poster files go |
+| `animations/` | HyperFrames source for each finished video (edit here, then re-render) |
 | `_headers` | Security headers for Cloudflare Pages |
 | `tests/` | Automated browser checks |
 | `HYPERFRAMES_VIDEO_PLAN.md` | Storyboards for the five videos |
@@ -60,6 +61,8 @@ Open the module's `.html` file in a text editor and change the text between the 
 2. Put it in `assets/videos/bariatric-education/` together with its captions file (`gut-brain-conversation.vtt`). A poster image is optional (`gut-brain-conversation.jpg`).
 3. In `assets/videos.js`, find that video and set `available: true`. Set `poster: true` if you added a poster. Paste the narration into `transcript`, one paragraph per quoted line.
 4. Preview the page and play the video with captions on.
+
+The Module 1 video (`beyond-a-smaller-stomach`) is done. Its source is `animations/beyond-a-smaller-stomach/index.html`. To change it, edit that file and render again from inside that folder with `npx hyperframes render . -o ../../assets/videos/bariatric-education/beyond-a-smaller-stomach.mp4` (this needs FFmpeg installed), then update the captions file and transcript to match.
 
 Only switch a video on after its file is in the folder. Until then patients see nothing in its place, and the written content is complete without it. In local preview a dashed box marks each empty video slot. Patients never see that box.
 
