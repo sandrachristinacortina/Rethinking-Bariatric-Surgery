@@ -55,13 +55,13 @@ These numbers now appear on the Module 2 page (inside each procedure's section) 
 
 | Procedure | Shown | Source checked |
 |---|---|---|
-| Sleeve gastrectomy | "About 25% of body weight lost, on average" | McCarty 2020 meta-analysis (28 studies, mean follow-up about 12 months): total body weight loss 25.1%. UHN Toronto Western information sheet (updated Sept 2025): 25%. |
-| Roux-en-Y gastric bypass | "About 30%" | UHN information sheet: 30%. No meta-analysis figure was checked for this one. |
-| SADI-S | "About 35% to 40%" | Verhoeff 2022 meta-analysis: 37.3%. UHN information sheet: 40% (at UHN, SADI is offered after a previous sleeve). Sabatella 2025 meta-analysis: about 10 percentage points more total weight loss than bypass. |
+| Sleeve gastrectomy | "20% to 25% of body weight lost, on average" (range set by Dr. Cortina) | McCarty 2020 meta-analysis (28 studies, mean follow-up about 12 months): total body weight loss 25.1%. UHN Toronto Western information sheet (updated Sept 2025): 25%. |
+| Roux-en-Y gastric bypass | "25% to 35%" (range set by Dr. Cortina) | UHN information sheet: 30%. No meta-analysis figure was checked for this one. |
+| SADI-S | "30% to 40%" (range set by Dr. Cortina) | Verhoeff 2022 meta-analysis: 37.3%. UHN information sheet: 40% (at UHN, SADI is offered after a previous sleeve). Sabatella 2025 meta-analysis: about 10 percentage points more total weight loss than bypass. |
 
 | Procedure | Hormone wording shown | Source checked |
 |---|---|---|
-| Sleeve | Ghrelin falls; GLP-1 and PYY rise after meals. Page adds that ghrelin is "made mostly in the part of the stomach that is removed". | McCarty 2020 (fasting ghrelin decreased; post-meal GLP-1 and PYY increased). The "made mostly in" wording was not checked against a source. |
+| Sleeve | Ghrelin falls. (A line saying GLP-1 and PYY rise after meals was removed on Dr. Cortina's instruction; the McCarty 2020 abstract does report a rise, so this is a clinical judgement recorded here.) Page adds that ghrelin is "made mostly in the part of the stomach that is removed". | McCarty 2020 (fasting ghrelin decreased; post-meal GLP-1 and PYY increased). The "made mostly in" wording was not checked against a source. |
 | Bypass | GLP-1 and PYY rise strongly after meals; ghrelin "is not lowered in the same way". Page adds that the stomach that makes ghrelin stays in the body. | Ahmed 2026 (sustained GLP-1 and PYY increases after bypass; durable ghrelin suppression after sleeve). Gu 2021 (fasting ghrelin lower after sleeve than bypass; increased after bypass). |
 | SADI-S | GLP-1 rises strongly after meals; ghrelin falls. Shown with "Newer procedure. Fewer studies so far." | One study only: Jimenez-Varas 2026 (31 SADI-S patients; "supraphysiological" GLP-1 responses; ghrelin suppressed after SADI-S). PYY is not mentioned for SADI-S because no source was checked. |
 
@@ -69,7 +69,7 @@ Points to decide:
 
 - **No ghrelin percentage is shown.** A specific percentage fall in ghrelin after sleeve gastrectomy was requested as an example. The meta-analyses checked report the fall as an effect size, not a percentage, and no source was found for a specific figure. If a figure and its source are supplied, it can be added to the page and video.
 - **Time point.** The figures are shown as averages with no time point. They are closest to results at about one to two years; long-term averages are generally lower because some weight is commonly regained. The page says results "can change over time".
-- **Comparing procedures.** Showing 25%, 30% and 35 to 40% side by side invites a ranking, which the brief asked to avoid. No risks are shown beside them. The UHN sheet lists nutritional risk as low, medium and high respectively.
+- **Comparing procedures.** Showing the three ranges side by side invites a ranking, which the brief asked to avoid. No risks are shown beside them. The UHN sheet lists nutritional risk as low, medium and high respectively.
 - All checks were made from article abstracts and the UHN sheet, not full texts.
 
 ## Claim-by-claim table
