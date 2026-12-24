@@ -16,7 +16,7 @@ window.RBS_VIDEOS = {
   items: {
     "beyond-a-smaller-stomach": {
       title: "Beyond a Smaller Stomach",
-      caption: "How the understanding of bariatric surgery has changed. 45 seconds, no sound.",
+      caption: "How the understanding of bariatric surgery has changed. 54 seconds, no sound.",
       available: true,
       poster: true,
       captions: false, // no sound, and all text is on screen, so no subtitles are shown
@@ -26,6 +26,7 @@ window.RBS_VIDEOS = {
         "Before surgery: after a meal, the gut sends signals to the brain. Hormones help the brain recognize that you have eaten.",
         "After surgery: for many people, these signals become stronger. Surgery changes the conversation between gut and brain. Responses vary by procedure and person.",
         "Why it matters: these signals help regulate appetite, fullness and metabolic health.",
+        "Today's medications: GLP-1 injections mimic these same fullness signals. Bariatric surgery changes the body's own fullness hormones. GLP-1 injections copy those hormones as a medication. In a way, these medications aim to re-create part of what surgery does.",
         "Surgery is a treatment. Not a measure of how hard someone has tried.",
         "General education. Not a substitute for individual medical advice."
       ]

@@ -32,6 +32,13 @@
 | 15 | All | **Module lead-in sentences** under each title, and the short descriptions on the module cards, were written for this resource. | New wording. | Review. |
 | 16 | Landing | **Clinic phone number** (604 704 4057) and the drsandracortina.com link were carried over from the GLP-1 guide. | Confirm they apply here. | Confirm. |
 
+### Module 1 video (added after the first review pass)
+
+The on-screen wording of the *Beyond a Smaller Stomach* video was written for the video and needs review. In particular:
+
+- "For many people, these signals become stronger" after surgery, shown as more signal dots arriving more often. Supported by the three gut-hormone reviews (higher post-meal GLP-1 and PYY); "Responses vary by procedure and person" is shown on screen.
+- "GLP-1 injections mimic these same fullness signals" and "these medications aim to re-create part of what surgery does". Requested by Dr. Cortina. Worded as "part of" because the reviews describe the overlap as partial: surgery also changes PYY and other signals that GLP-1 medications do not reproduce.
+
 ## Claim-by-claim table
 
 | Module | Claim (as shown to patients) | Source | Source date | Checked | Qualifications | Status |

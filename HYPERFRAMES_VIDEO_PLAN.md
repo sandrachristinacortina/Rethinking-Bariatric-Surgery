@@ -26,6 +26,8 @@ Narration below is an outline, not a final script. Final narration needs physici
 
 ## 1. `beyond-a-smaller-stomach`
 
+> **Status: produced.** The finished video differs from the outline below. It is 54 seconds, silent with on-screen text, shows a before-and-after surgery comparison of gut-to-brain signals, and ends with a scene on GLP-1 injections mimicking the same fullness signals. The source of truth is `animations/beyond-a-smaller-stomach/index.html`.
+
 - **Module:** 1, Is bariatric surgery a last resort?
 - **Duration:** 45 seconds
 - **Learning objective:** The viewer understands that surgery is now understood as a metabolic treatment, not only a way of limiting how much a person can eat.
