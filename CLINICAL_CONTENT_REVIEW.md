@@ -39,6 +39,16 @@ The on-screen wording of the *Beyond a Smaller Stomach* video was written for th
 - "For many people, these signals become stronger" after surgery, shown as more signal dots arriving more often. Supported by the three gut-hormone reviews (higher post-meal GLP-1 and PYY); "Responses vary by procedure and person" is shown on screen.
 - "GLP-1 injections mimic these same fullness signals" and "these medications aim to re-create part of what surgery does". Requested by Dr. Cortina. Worded as "part of" because the reviews describe the overlap as partial: surgery also changes PYY and other signals that GLP-1 medications do not reproduce.
 
+### SADI-S and the Module 2 video (added at Dr. Cortina's request)
+
+SADI-S was added to Module 2 as a fourth diagram, and the *Sleeve, Bypass and SADI-S* video was made. None of this wording was in the brief, so all of it needs review:
+
+- **Page text:** "SADI-S stands for single anastomosis duodeno-ileal bypass with sleeve gastrectomy. A sleeve gastrectomy is performed, and the small intestine is divided just below the stomach and joined to a lower part of the small intestine. Food then bypasses a long section of the small intestine. This changes stomach capacity, the route that food takes, how nutrients are absorbed and hormonal signalling."
+- **Page note:** "Because food bypasses more of the small intestine, lifelong vitamin and mineral supplements and regular bloodwork are especially important. Not every program offers this procedure." The Richmond program lists SADI-S; the Victoria booklet lists sleeve and bypass only. No source was checked for the supplement wording specific to SADI-S.
+- **Diagram:** schematic only. The length of intestine bypassed is not to scale, and the join is drawn low on the left of the picture for clarity.
+- **Video wording:** "A sleeve, plus one new connection lower in the small intestine. Food bypasses a long section of intestine. Digestive juices join it further down." and the closing line "Each one also changes the signals between gut and brain." The gut-hormone reviews used for this resource cover sleeve and bypass; the statement is extended to SADI-S without a source checked for that procedure.
+- **Not shown:** risks, outcomes, numbers or any ranking of the three procedures.
+
 ## Claim-by-claim table
 
 | Module | Claim (as shown to patients) | Source | Source date | Checked | Qualifications | Status |

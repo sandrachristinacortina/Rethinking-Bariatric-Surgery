@@ -74,7 +74,7 @@ await p.eval(`document.getElementById('gb-before').focus()`); await p.key("Arrow
 ok("M2: arrow key switches to 'after'", await p.eval(vis) === "gb-after" && await p.eval(`document.getElementById('gb-after').checked`));
 ok("M2: dots animate (after view)", await p.eval(`getComputedStyle(document.querySelector('.gb-after .gb-dot')).animationName`) === "gb-travel");
 ok("M2: simplified-representation statement present", (await p.eval(`document.body.innerText`)).includes("This illustration is a simplified representation. Hormonal responses vary by procedure and individual."));
-ok("M2: three anatomy diagrams in expandable sections", await p.eval(`document.querySelectorAll('details.disclosure svg.anat').length`) === 3);
+ok("M2: four anatomy diagrams in expandable sections", await p.eval(`document.querySelectorAll('details.disclosure svg.anat').length`) === 4);
 
 // --- Module 4 calculator
 await p.goto("thinking-beyond-today.html");

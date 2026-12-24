@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>Sleeve, Bypass and SADI-S</title>
+<style>
+  :root {
+    --bg: #f7f9fd;
+    --surface: #ffffff;
+    --ink: #16302f;
+    --muted: #41595a;
+    --line: #d5dbee;
+    --teal: #0a7f7a;
+    --aqua: #1eeee7;
+    --lav: #d9e0f8;
+    --coral: #ff6b4a;
+    --sun: #ffb703;
+    --pink: #e0468f;
+    --violet: #7a5cf0;
+    --green: #2fb673;
+    --serif: ui-serif, Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); }
+  #root {
+    position: relative; width: 1920px; height: 1080px; overflow: hidden;
+    background:
+      radial-gradient(900px 700px at 4% 0%, #c9fbf8 0%, transparent 62%),
+      radial-gradient(800px 640px at 100% 4%, #ffe6b8 0%, transparent 60%),
+      radial-gradient(900px 700px at 96% 100%, #e3d9ff 0%, transparent 60%),
+      radial-gradient(760px 600px at 0% 100%, #ffd9e8 0%, transparent 60%),
+      var(--bg);
+    color: var(--ink); font-family: var(--sans);
+  }
+  .clip { position: absolute; inset: 0; }
+  h1, h2 { font-family: var(--serif); font-weight: 600; margin: 0; letter-spacing: -0.01em; }
+  p { margin: 0; }
+
+  /* Floating colour shapes (always present, drift slowly) */
+  .orb { position: absolute; border-radius: 50%; opacity: 0.85; }
+  #orb1 { left: 26px; top: 24px; width: 120px; height: 120px; background: var(--sun); }
+  #orb2 { left: 1790px; top: 60px; width: 84px; height: 84px; background: var(--pink); }
+  #orb3 { left: 1760px; top: 920px; width: 140px; height: 140px; background: var(--aqua); }
+  #orb4 { left: 24px; top: 962px; width: 96px; height: 96px; background: var(--violet); }
+  #orb5 { left: 930px; top: 60px; width: 56px; height: 56px; background: var(--green); }
+  #orb6 { left: 1000px; top: 980px; width: 64px; height: 64px; background: var(--coral); }
+
+  /* Title */
+  #s-title, #s-close { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 200px; }
+  #s-title .eyebrow { font-size: 40px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+  #s-title h1 { font-size: 140px; line-height: 1.05; margin-top: 36px; }
+  #s-title h1 span { color: var(--teal); }
+  #title-rule { width: 420px; height: 12px; border-radius: 6px; margin-top: 56px; background: linear-gradient(90deg, var(--coral), var(--sun), var(--green), var(--aqua), var(--violet), var(--pink)); }
+  #title-sub { font-size: 56px; color: var(--muted); margin-top: 52px; }
+
+  /* Diagram card */
+  #card {
+    position: absolute; left: 100px; top: 150px; width: 840px; height: 800px;
+    background: var(--surface); border: 2px solid var(--line); border-radius: 48px;
+    box-shadow: 0 30px 70px rgb(22 48 47 / 0.12);
+  }
+  #card svg { position: absolute; left: 112px; top: 12px; width: 615px; height: 776px; }
+  #card text { font-family: var(--sans); font-weight: 700; font-size: 19px; fill: var(--ink); }
+  .out { fill: none; stroke: var(--ink); stroke-linecap: round; stroke-linejoin: round; }
+  .in { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .organ { stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; }
+  .removed { fill: #f1f3fb; stroke: #8792a8; stroke-width: 2.5; stroke-dasharray: 6 6; stroke-linejoin: round; }
+  .remnant { fill: #ffd166; stroke: var(--ink); stroke-width: 2.5; stroke-dasharray: 7 5; stroke-linejoin: round; }
+  .jdash { fill: none; stroke: var(--ink); stroke-width: 2; stroke-dasharray: 5 6; stroke-linecap: round; }
+  .route { fill: none; stroke: none; }
+  .fdot { fill: var(--green); stroke: var(--ink); stroke-width: 2; }
+  .jdot { fill: #ff8a1f; stroke: var(--ink); stroke-width: 1.5; }
+  .arrow { fill: var(--ink); }
+  .badge { position: absolute; right: 30px; top: 30px; font-size: 38px; font-weight: 800; line-height: 1; padding: 20px 32px; border-radius: 50px; color: #fff; }
+  #b-normal { background: #41595a; }
+  #b-sleeve { background: linear-gradient(90deg, var(--coral), var(--pink)); }
+  #b-bypass { background: linear-gradient(90deg, var(--violet), #0a7f7a); }
+  #b-sadi { background: linear-gradient(90deg, #d98a00, var(--coral)); }
+
+  /* Text panels */
+  .panel { position: absolute; left: 1020px; top: 150px; width: 800px; height: 800px; display: flex; flex-direction: column; justify-content: center; }
+  .step { font-size: 36px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+  .panel h2 { font-size: 76px; line-height: 1.1; margin-top: 22px; }
+  .panel .body { font-size: 48px; line-height: 1.32; color: var(--muted); margin-top: 32px; }
+  .key { display: flex; flex-wrap: wrap; gap: 16px 30px; margin-top: 40px; font-size: 36px; font-weight: 700; }
+  .key span { display: inline-flex; align-items: center; gap: 14px; }
+  .key i { width: 64px; height: 28px; border-radius: 14px; border: 3px solid var(--ink); }
+  .k-food { background: #7fe3da; } .k-juice { background: #ffd166; border-style: dashed !important; } .k-mix { background: #cdbfff; }
+
+  /* Closing */
+  #s-close h2 { font-size: 116px; line-height: 1.1; }
+  #close-2 { font-family: var(--serif); font-weight: 600; font-size: 76px; line-height: 1.15; color: var(--teal); margin-top: 40px; }
+  #close-rule { width: 420px; height: 12px; border-radius: 6px; margin-top: 56px; background: linear-gradient(90deg, var(--coral), var(--sun), var(--green), var(--aqua), var(--violet), var(--pink)); }
+  #close-3 { font-size: 42px; color: var(--ink); margin-top: 52px; font-weight: 600; }
+  #close-4 { font-size: 40px; color: var(--muted); margin-top: 26px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-start="0" data-duration="64" data-width="1920" data-height="1080">
+
+  <div id="s-bg" class="clip" data-start="0" data-duration="64" data-track-index="0">
+    <div class="orb" id="orb1"></div><div class="orb" id="orb2"></div><div class="orb" id="orb3"></div>
+    <div class="orb" id="orb4"></div><div class="orb" id="orb5"></div><div class="orb" id="orb6"></div>
+  </div>
+
+  <section id="s-title" class="clip" data-start="0" data-duration="6" data-track-index="1">
+    <p class="eyebrow">Rethinking Bariatric Surgery</p>
+    <h1>Sleeve, Bypass <span>and SADI-S</span></h1>
+    <div id="title-rule"></div>
+    <p id="title-sub">How three procedures change the digestive system</p>
+  </section>
+
+  <section id="s-stage" class="clip" data-start="6" data-duration="50" data-track-index="1">
+    <div id="card">
+      <svg viewBox="0 0 320 404" aria-hidden="true">
+        <defs>
+          <linearGradient id="g-stomach" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset="1" stop-color="#ff7fa8"/></linearGradient>
+        </defs>
+
+        <g id="g-normal">
+          <path class="out" stroke-width="22" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L236 296 C262 296 262 330 236 330 L92 330 C66 330 66 362 92 362 L250 362"/><path class="out" stroke-width="22" d="M140 16 L140 94"/><path class="in" stroke="#ffd166" stroke-width="17" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L236 296 C262 296 262 330 236 330 L92 330 C66 330 66 362 92 362 L250 362"/><path class="in" stroke="#ffb199" stroke-width="17" d="M140 16 L140 94"/>
+          <path class="organ" fill="url(#g-stomach)" d="M151 92 C151 70 175 56 200 58 C240 60 264 98 262 146 C260 198 220 240 166 242 C140 243 116 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+          <path class="arrow" d="M268 352 L282 362 L268 372 Z"/>
+          <text x="118" y="150" text-anchor="end">Stomach</text>
+          <text x="160" y="398" text-anchor="middle">Small intestine</text>
+        </g>
+
+        <g id="g-sleeve">
+          <path id="sl-removed" class="removed" d="M151 92 C151 70 175 56 200 58 C240 60 264 98 262 146 C260 198 220 240 166 242 C140 243 116 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+          <path class="out" stroke-width="22" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L236 296 C262 296 262 330 236 330 L92 330 C66 330 66 362 92 362 L250 362"/><path class="out" stroke-width="22" d="M140 16 L140 94"/><path class="in" stroke="#ffd166" stroke-width="17" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L236 296 C262 296 262 330 236 330 L92 330 C66 330 66 362 92 362 L250 362"/><path class="in" stroke="#ffb199" stroke-width="17" d="M140 16 L140 94"/>
+          <path class="organ" fill="url(#g-stomach)" d="M151 92 C153 120 160 150 158 180 C155 215 130 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+          <path class="arrow" d="M268 352 L282 362 L268 372 Z"/>
+          <text x="118" y="150" text-anchor="end">Sleeve</text>
+          <text id="sl-removed-lbl" x="212" y="156" text-anchor="middle">Removed</text>
+          <text x="160" y="398" text-anchor="middle">Intestine not rerouted</text>
+        </g>
+
+        <g id="g-bypass">
+          <path class="out" stroke-width="22" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L166 296"/>
+          <path class="remnant" d="M162 104 C166 76 180 58 200 58 C240 60 264 98 262 146 C260 198 220 240 166 242 C140 243 116 236 100 226 L100 198 C118 202 130 190 131 168 C132 155 131 145 130 134 L160 134 Z"/>
+          <path class="out" stroke-width="22" d="M178 300 C178 330 200 330 240 330 C266 330 266 362 240 362 L80 362"/><path class="out" stroke-width="20" d="M143 120 C143 150 178 148 178 182 L178 296"/><path class="out" stroke-width="22" d="M140 16 L140 94"/><path class="in" stroke="#ffd166" stroke-width="17" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L166 296"/><path class="in" stroke="#cdbfff" stroke-width="17" d="M178 300 C178 330 200 330 240 330 C266 330 266 362 240 362 L80 362"/><path class="in" stroke="#7fe3da" stroke-width="15" d="M143 120 C143 150 178 148 178 182 L178 296"/><path class="in" stroke="#7fe3da" stroke-width="17" d="M140 16 L140 94"/>
+          <path class="jdash" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L166 296"/>
+          <path class="organ" fill="#7fe3da" d="M129 92 L151 92 C158 100 160 112 156 123 L128 123 C126 112 127 100 129 92 Z"/>
+          <path class="arrow" d="M62 352 L48 362 L62 372 Z"/>
+          <text x="120" y="114" text-anchor="end">Pouch</text>
+          <text x="214" y="108" text-anchor="middle" style="font-size:16px">Bypassed</text>
+          <text x="214" y="128" text-anchor="middle" style="font-size:16px">stomach</text>
+        </g>
+
+        <g id="g-sadi">
+          <path class="removed" d="M151 92 C151 70 175 56 200 58 C240 60 264 98 262 146 C260 198 220 240 166 242 C140 243 116 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+          <path class="out" stroke-width="22" d="M98 256 L236 256 C262 256 262 290 236 290 L92 290 C74 290 70 300 70 310 C70 322 60 326 48 326"/><path class="out" stroke-width="22" d="M44 326 C44 352 60 364 90 364 L262 364"/><path class="out" stroke-width="22" d="M100 212 C70 212 44 224 44 252 L44 326"/><path class="out" stroke-width="22" d="M140 16 L140 94"/><path class="in" stroke="#ffd166" stroke-width="17" d="M98 256 L236 256 C262 256 262 290 236 290 L92 290 C74 290 70 300 70 310 C70 322 60 326 48 326"/><path class="in" stroke="#cdbfff" stroke-width="17" d="M44 326 C44 352 60 364 90 364 L262 364"/><path class="in" stroke="#7fe3da" stroke-width="17" d="M100 212 C70 212 44 224 44 252 L44 326"/><path class="in" stroke="#7fe3da" stroke-width="17" d="M140 16 L140 94"/>
+          <path class="jdash" d="M98 256 L236 256 C262 256 262 290 236 290 L92 290 C74 290 70 300 70 310 C70 322 60 326 48 326"/>
+          <path class="organ" fill="#7fe3da" d="M151 92 C153 120 160 150 158 180 C155 215 130 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+          <path class="arrow" d="M280 354 L294 364 L280 374 Z"/>
+          <text x="118" y="150" text-anchor="end">Sleeve</text>
+          <text x="212" y="156" text-anchor="middle">Removed</text>
+          <circle cx="44" cy="326" r="15" fill="none" stroke="#e0468f" stroke-width="4"/><circle cx="34" cy="394" r="8" fill="none" stroke="#e0468f" stroke-width="4"/><text x="50" y="400">New connection</text>
+        </g>
+
+        <path class="route" id="r-normal" d="M140 10 L140 96 C150 140 205 185 165 222 C135 234 112 214 100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L236 296 C262 296 262 330 236 330 L92 330 C66 330 66 362 92 362 L250 362"/>
+        <path class="route" id="r-sleeve" d="M140 10 L140 96 C143 140 150 190 128 214 L100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L236 296 C262 296 262 330 236 330 L92 330 C66 330 66 362 92 362 L250 362"/>
+        <path class="route" id="r-byp" d="M140 10 L142 118 C143 150 178 148 178 182 L178 300 C178 330 200 330 240 330 C266 330 266 362 240 362 L80 362"/>
+        <path class="route" id="r-bypj" d="M150 190 C140 220 110 212 100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L170 296 C178 300 178 330 200 330 L240 330 C266 330 266 362 240 362 L80 362"/>
+        <path class="route" id="r-sadi" d="M140 10 L140 96 C143 140 150 190 128 214 L100 212 C70 212 44 224 44 252 L44 326 C44 352 60 364 90 364 L262 364"/>
+        <path class="route" id="r-sadij" d="M98 256 L236 256 C262 256 262 290 236 290 L92 290 C74 290 70 300 70 310 C70 322 60 326 48 326 C44 352 60 364 90 364 L262 364"/>
+        <circle class="fdot" id="f1" r="7.5" opacity="0"/><circle class="fdot" id="f2" r="7.5" opacity="0"/>
+        <circle class="jdot" id="j1" r="5" opacity="0"/><circle class="jdot" id="j2" r="5" opacity="0"/><circle class="jdot" id="j3" r="5" opacity="0"/>
+      </svg>
+      <p class="badge" id="b-normal">Before surgery</p>
+      <p class="badge" id="b-sleeve">Sleeve gastrectomy</p>
+      <p class="badge" id="b-bypass">Gastric bypass</p>
+      <p class="badge" id="b-sadi">SADI-S</p>
+    </div>
+  </section>
+
+  <section id="p1" class="clip panel" data-start="6" data-duration="8" data-track-index="2">
+    <p class="step">Before surgery</p>
+    <h2>Food travels through the stomach, then the small intestine.</h2>
+    <p class="body" id="p1-body">Along the way, the gut sends fullness signals to the brain.</p>
+  </section>
+
+  <section id="p2" class="clip panel" data-start="14" data-duration="12" data-track-index="3">
+    <p class="step">Sleeve gastrectomy</p>
+    <h2>A large part of the stomach is removed.</h2>
+    <p class="body" id="p2-body">A narrow, sleeve-shaped stomach remains. The intestines are not rerouted.</p>
+  </section>
+
+  <section id="p3" class="clip panel" data-start="26" data-duration="14.5" data-track-index="2">
+    <p class="step">Roux-en-Y gastric bypass</p>
+    <h2>A small pouch is joined to a lower part of the small intestine.</h2>
+    <p class="body" id="p3-body">The bypassed stomach stays in the body. Its digestive juices rejoin the food lower down.</p>
+    <p class="key" id="p3-key"><span><i class="k-food"></i>Food</span><span><i class="k-juice"></i>Digestive juices</span><span><i class="k-mix"></i>Together</span></p>
+  </section>
+
+  <section id="p4" class="clip panel" data-start="40.5" data-duration="15.5" data-track-index="3">
+    <p class="step">SADI-S</p>
+    <h2>A sleeve, plus one new connection lower in the small intestine.</h2>
+    <p class="body" id="p4-body">Food bypasses a long section of intestine. Digestive juices join it further down.</p>
+    <p class="key" id="p4-key"><span><i class="k-food"></i>Food</span><span><i class="k-juice"></i>Digestive juices</span><span><i class="k-mix"></i>Together</span></p>
+  </section>
+
+  <section id="s-close" class="clip" data-start="56" data-duration="8" data-track-index="1">
+    <h2 id="close-1">Different anatomy.</h2>
+    <p id="close-2">Each one also changes the signals between gut and brain.</p>
+    <div id="close-rule"></div>
+    <p id="close-3">A bariatric care team can explain which procedures a program offers.</p>
+    <p id="close-4">General education. Not a substitute for individual medical advice.</p>
+  </section>
+</div>
+
+<script src="gsap.min.js"></script>
+<script>
+  (function () {
+    var tl = gsap.timeline({ paused: true });
+    var rise = function (sel, t, d) {
+      tl.fromTo(sel, { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: d || 0.7, ease: "power2.out" }, t);
+    };
+    var fade = function (sel, t) {
+      tl.to(sel, { opacity: 0, duration: 0.5, ease: "power1.in" }, t);
+    };
+    var pop = function (sel, t) {
+      tl.fromTo(sel, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.6)" }, t);
+    };
+    var swap = function (from, to, t) {
+      tl.to(from, { opacity: 0, duration: 0.8, ease: "power1.inOut" }, t);
+      tl.to(to, { opacity: 1, duration: 0.8, ease: "power1.inOut" }, t);
+    };
+    // Moves a dot along a hidden route; it fades in at the start and out at the end.
+    var travel = function (dotId, routeId, start, dur) {
+      var dot = document.getElementById(dotId), route = document.getElementById(routeId);
+      var L = route.getTotalLength(), proxy = { p: 0 };
+      tl.to(proxy, { p: 1, duration: dur, ease: "none", onUpdate: function () {
+        var pt = route.getPointAtLength(proxy.p * L);
+        dot.setAttribute("cx", pt.x);
+        dot.setAttribute("cy", pt.y);
+        dot.setAttribute("opacity", Math.max(0, Math.min(1, proxy.p * 12, (1 - proxy.p) * 12)));
+      } }, start);
+    };
+
+    var drift = [[40, -30], [-36, 44], [-44, -36], [36, -40], [30, 34], [-30, -28]];
+    for (var i = 0; i < 6; i++) {
+      tl.fromTo("#orb" + (i + 1), { x: 0, y: 0, scale: 0.9 }, { x: drift[i][0], y: drift[i][1], scale: 1.1, duration: 64, ease: "sine.inOut" }, 0);
+    }
+
+    // Title (0 to 6)
+    tl.fromTo("#title-rule", { scaleX: 0 }, { scaleX: 1, duration: 1, ease: "power2.out" }, 0.3);
+    rise("#title-sub", 0.9);
+    fade("#s-title", 5.5);
+
+    tl.set(["#g-sleeve", "#g-bypass", "#g-sadi", "#b-normal", "#b-sleeve", "#b-bypass", "#b-sadi"], { opacity: 0 }, 0);
+
+    // Before surgery (6 to 14)
+    tl.fromTo("#card", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 6);
+    pop("#b-normal", 6.5);
+    rise("#p1", 6.3);
+    travel("f1", "r-normal", 7.2, 5.6);
+    rise("#p1-body", 9.6);
+    fade("#p1", 13.5);
+    fade("#b-normal", 13.6);
+
+    // Sleeve gastrectomy (14 to 26)
+    swap("#g-normal", "#g-sleeve", 14);
+    pop("#b-sleeve", 14.3);
+    rise("#p2", 14.2);
+    tl.fromTo(["#sl-removed", "#sl-removed-lbl"], { opacity: 0 }, { opacity: 1, duration: 0.8 }, 15);
+    rise("#p2-body", 17.4);
+    travel("f1", "r-sleeve", 18.4, 5.6);
+    fade("#p2", 25.5);
+    fade("#b-sleeve", 25.6);
+
+    // Gastric bypass (26 to 40.5)
+    swap("#g-sleeve", "#g-bypass", 26);
+    pop("#b-bypass", 26.3);
+    rise("#p3", 26.2);
+    travel("f1", "r-byp", 28.2, 4.6);
+    rise("#p3-body", 30);
+    pop("#p3-key", 32.4);
+    travel("j1", "r-bypj", 32.6, 4.6);
+    travel("j2", "r-bypj", 33.4, 4.6);
+    travel("j3", "r-bypj", 34.2, 4.6);
+    travel("f2", "r-byp", 34.6, 4.6);
+    fade("#p3", 40);
+    fade("#b-bypass", 40.1);
+
+    // SADI-S (40.5 to 56)
+    swap("#g-bypass", "#g-sadi", 40.5);
+    pop("#b-sadi", 40.8);
+    rise("#p4", 40.7);
+    travel("f1", "r-sadi", 42.8, 4.4);
+    rise("#p4-body", 44.6);
+    pop("#p4-key", 47);
+    travel("j1", "r-sadij", 47.2, 5);
+    travel("j2", "r-sadij", 48, 5);
+    travel("j3", "r-sadij", 48.8, 5);
+    travel("f2", "r-sadi", 49.6, 4.4);
+    fade("#p4", 55.4);
+    fade("#s-stage", 55.4);
+
+    // Closing (56 to 64)
+    rise("#close-1", 56.1);
+    rise("#close-2", 57.2);
+    tl.fromTo("#close-rule", { scaleX: 0 }, { scaleX: 1, duration: 1, ease: "power2.out" }, 58.2);
+    rise("#close-3", 59.3);
+    rise("#close-4", 60.3);
+    tl.to("#s-close", { opacity: 1, duration: 0.01 }, 63.99);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["root"] = tl;
+  })();
+</script>
+</body>
+</html>
