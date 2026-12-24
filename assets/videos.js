@@ -23,7 +23,8 @@ window.RBS_VIDEOS = {
       transcript: [
         "Beyond a Smaller Stomach. A new way to understand an established treatment.",
         "The old explanation: a smaller stomach holds less food. That is part of the story. But not all of it.",
-        "What we know now: surgery also changes the conversation between gut and brain. Hormone signals from the digestive system travel to the brain.",
+        "Before surgery: after a meal, the gut sends signals to the brain. Hormones help the brain recognize that you have eaten.",
+        "After surgery: for many people, these signals become stronger. Surgery changes the conversation between gut and brain. Responses vary by procedure and person.",
         "Why it matters: these signals help regulate appetite, fullness and metabolic health.",
         "Surgery is a treatment. Not a measure of how hard someone has tried.",
         "General education. Not a substitute for individual medical advice."

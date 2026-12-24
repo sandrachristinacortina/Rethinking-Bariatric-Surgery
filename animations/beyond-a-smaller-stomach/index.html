@@ -72,6 +72,11 @@
   #size-lbl { fill: #b23a1e; }
   #sig-lbl { fill: var(--teal); }
 
+  .badge { position: absolute; right: 36px; bottom: 34px; font-size: 40px; font-weight: 800; line-height: 1; padding: 22px 34px; border-radius: 50px; }
+  #badge-before { background: var(--lav); color: #27305e; }
+  #badge-after { background: linear-gradient(90deg, var(--coral), var(--pink), var(--violet)); color: #fff; }
+  .note { font-size: 40px; font-weight: 700; color: var(--teal); margin-top: 36px; }
+
   /* Text panels */
   .panel { position: absolute; left: 1020px; top: 150px; width: 800px; height: 800px; display: flex; flex-direction: column; justify-content: center; }
   .step { font-size: 36px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
@@ -131,7 +136,8 @@
           </g>
           <path class="out" stroke-width="22" d="M140 16 L140 94"/>
           <path class="in" stroke="#ffb199" stroke-width="17" d="M140 16 L140 94"/>
-          <path class="organ" stroke-width="3.5" fill="url(#g-stomach)" d="M151 92 C151 70 175 56 200 58 C240 60 264 98 262 146 C260 198 220 240 166 242 C140 243 116 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+          <path id="st-before" class="organ" stroke-width="3.5" fill="url(#g-stomach)" d="M151 92 C151 70 175 56 200 58 C240 60 264 98 262 146 C260 198 220 240 166 242 C140 243 116 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+          <path id="st-after" class="organ" stroke-width="3.5" fill="url(#g-stomach)" d="M151 92 C153 120 160 150 158 180 C155 215 130 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
         </g>
         <text x="98" y="222" text-anchor="end">Stomach</text>
         <g id="gut-lbl"><text x="128" y="418" text-anchor="middle">Small intestine</text></g>
@@ -151,26 +157,36 @@
           <circle class="dot" r="9" fill="#2fb673" opacity="0"/>
         </g>
       </svg>
+      <p class="badge" id="badge-before">Before surgery</p>
+      <p class="badge" id="badge-after">After surgery</p>
     </div>
   </section>
 
   <!-- Scene 2: the old explanation -->
-  <section id="p2" class="clip panel" data-start="6" data-duration="8.5" data-track-index="2">
+  <section id="p2" class="clip panel" data-start="6" data-duration="7.5" data-track-index="2">
     <p class="step">The old explanation</p>
     <h2>A smaller stomach holds less food.</h2>
     <p class="body" id="p2-body">That is part of the story.</p>
     <p class="chip" id="p2-chip">But not all of it</p>
   </section>
 
-  <!-- Scene 3: signals -->
-  <section id="p3" class="clip panel" data-start="14.5" data-duration="13.5" data-track-index="3">
-    <p class="step">What we know now</p>
-    <h2>Surgery also changes the conversation between gut and brain.</h2>
-    <p class="body" id="p3-body">Hormone signals from the digestive system travel to the brain.</p>
+  <!-- Scene 3: before surgery -->
+  <section id="p3" class="clip panel" data-start="13.5" data-duration="7" data-track-index="3">
+    <p class="step">Before surgery</p>
+    <h2>After a meal, the gut sends signals to the brain.</h2>
+    <p class="body" id="p3-body">Hormones help the brain recognize that you have eaten.</p>
   </section>
 
-  <!-- Scene 4: what the signals do -->
-  <section id="p4" class="clip panel" data-start="28" data-duration="9" data-track-index="2">
+  <!-- Scene 4: after surgery -->
+  <section id="p3b" class="clip panel" data-start="20.5" data-duration="8.5" data-track-index="2">
+    <p class="step">After surgery</p>
+    <h2>For many people, these signals become stronger.</h2>
+    <p class="body" id="p3b-body">Surgery changes the conversation between gut and brain.</p>
+    <p class="note" id="p3b-note">Responses vary by procedure and person.</p>
+  </section>
+
+  <!-- Scene 5: what the signals do -->
+  <section id="p4" class="clip panel" data-start="29" data-duration="8" data-track-index="3">
     <p class="step">Why it matters</p>
     <h2>These signals help regulate</h2>
     <div class="tiles">
@@ -215,48 +231,60 @@
     rise("#title-sub", 0.9);
     fade("#s-title", 5.5);
 
-    // The old explanation (6 to 14.5): stomach and its size only
-    tl.set(["#brain", "#gut", "#gut-lbl", "#signals", "#brain-glow"], { opacity: 0 }, 0);
+    // The old explanation (6 to 13.5): stomach and its size only
+    tl.set(["#brain", "#gut", "#gut-lbl", "#signals", "#brain-glow", "#st-after", "#badge-before", "#badge-after"], { opacity: 0 }, 0);
     tl.fromTo("#card", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 6);
     rise("#p2", 6.3);
-    tl.fromTo("#size", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 7.2);
-    rise("#p2-body", 9.2);
-    pop("#p2-chip", 11.2);
-    fade("#size", 13.6);
-    fade("#p2", 14);
+    tl.fromTo("#size", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 7.0);
+    rise("#p2-body", 8.6);
+    pop("#p2-chip", 10.4);
+    fade("#size", 12.6);
+    fade("#p2", 13);
 
-    // What we know now (14.5 to 28): the picture widens to gut and brain
-    rise("#p3", 14.6);
-    tl.to(["#gut", "#gut-lbl"], { opacity: 1, duration: 0.9, ease: "power2.out" }, 14.8);
-    tl.to("#brain", { opacity: 1, duration: 0.9, ease: "power2.out" }, 15.4);
-    tl.to("#signals", { opacity: 1, duration: 0.8 }, 16.2);
-    rise("#p3-body", 19);
-
-    // Colourful signal dots travel from the intestine to the brain
+    // Signal dots travel from the intestine to the brain along the dotted line
     var path = document.getElementById("sig-path");
     var len = path.getTotalLength();
     var dots = document.querySelectorAll(".dot");
-    for (var d = 0; d < dots.length; d++) {
-      (function (dot, n) {
-        var proxy = { p: 0 };
-        var place = function () {
-          var pt = path.getPointAtLength(proxy.p * len);
-          dot.setAttribute("cx", pt.x);
-          dot.setAttribute("cy", pt.y);
-          dot.setAttribute("opacity", Math.max(0, Math.min(1, proxy.p * 8, (1 - proxy.p) * 8)));
-        };
-        tl.to(proxy, { p: 1, duration: 3.2, ease: "none", repeat: 5, onUpdate: place }, 16.8 + n * 0.53);
-      })(dots[d], d);
-    }
-    // The brain lights up as signals arrive
-    tl.to("#brain-glow", { opacity: 0.55, scale: 1.12, transformOrigin: "50% 50%", duration: 0.9, ease: "sine.inOut", repeat: 17, yoyo: true }, 19.6);
-    fade("#p3", 27.5);
+    var send = function (dot, start, dur) {
+      var proxy = { p: 0 };
+      tl.to(proxy, { p: 1, duration: dur, ease: "none", onUpdate: function () {
+        var pt = path.getPointAtLength(proxy.p * len);
+        dot.setAttribute("cx", pt.x);
+        dot.setAttribute("cy", pt.y);
+        dot.setAttribute("opacity", Math.max(0, Math.min(1, proxy.p * 8, (1 - proxy.p) * 8)));
+      } }, start);
+    };
 
-    // Why it matters (28 to 37)
-    rise("#p4", 28.1);
-    pop("#t1", 29.2);
-    pop("#t2", 30.4);
-    pop("#t3", 31.6);
+    // Before surgery (13.5 to 20.5): a steady, gentle flow of signals
+    rise("#p3", 13.6);
+    tl.to(["#gut", "#gut-lbl"], { opacity: 1, duration: 0.8, ease: "power2.out" }, 13.6);
+    tl.to("#brain", { opacity: 1, duration: 0.8, ease: "power2.out" }, 14);
+    tl.to("#signals", { opacity: 1, duration: 0.6 }, 14.4);
+    pop("#badge-before", 14.2);
+    send(dots[0], 14.9, 2.6);
+    send(dots[3], 16.0, 2.6);
+    send(dots[1], 17.1, 2.6);
+    rise("#p3-body", 16.4);
+    tl.to("#brain-glow", { opacity: 0.22, duration: 0.8, ease: "sine.inOut", repeat: 3, yoyo: true }, 17);
+    fade("#p3", 20);
+    fade("#badge-before", 20.1);
+
+    // After surgery (20.5 onward): the stomach changes; more signals, more often
+    tl.to("#st-before", { opacity: 0, duration: 0.7, ease: "power1.inOut" }, 20.5);
+    tl.to("#st-after", { opacity: 1, duration: 0.7, ease: "power1.inOut" }, 20.5);
+    pop("#badge-after", 20.7);
+    rise("#p3b", 20.7);
+    for (var k = 0; 21.5 + k * 0.32 < 35.9; k++) send(dots[k % 6], 21.5 + k * 0.32, 1.9);
+    tl.to("#brain-glow", { opacity: 0.65, scale: 1.12, transformOrigin: "50% 50%", duration: 0.6, ease: "sine.inOut", repeat: 22, yoyo: true }, 22.6);
+    rise("#p3b-body", 23.4);
+    rise("#p3b-note", 25.6);
+    fade("#p3b", 28.5);
+
+    // Why it matters (29 to 37)
+    rise("#p4", 29.1);
+    pop("#t1", 30.1);
+    pop("#t2", 31.2);
+    pop("#t3", 32.3);
     fade("#p4", 36.4);
     fade("#s-stage", 36.4);
 
