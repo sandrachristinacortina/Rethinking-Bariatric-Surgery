@@ -438,7 +438,8 @@
     track.label = "English";
     track.default = true;
     video.appendChild(src);
-    video.appendChild(track);
+    // Silent videos whose text is already on screen can set captions: false.
+    if (v.captions !== false) video.appendChild(track);
     frame.appendChild(video);
     slot.appendChild(frame);
     slot.appendChild(el("figcaption", "", v.caption));

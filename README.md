@@ -62,7 +62,7 @@ Open the module's `.html` file in a text editor and change the text between the 
 3. In `assets/videos.js`, find that video and set `available: true`. Set `poster: true` if you added a poster. Paste the narration into `transcript`, one paragraph per quoted line.
 4. Preview the page and play the video with captions on.
 
-The Module 1 video (`beyond-a-smaller-stomach`) is done. Its source is `animations/beyond-a-smaller-stomach/index.html`. To change it, edit that file and render again from inside that folder with `npx hyperframes render . -o ../../assets/videos/bariatric-education/beyond-a-smaller-stomach.mp4` (this needs FFmpeg installed), then update the captions file and transcript to match.
+The Module 1 video (`beyond-a-smaller-stomach`) is done. Its source is `animations/beyond-a-smaller-stomach/index.html`. To change it, edit that file and render again from inside that folder with `npx hyperframes render . -o ../../assets/videos/bariatric-education/beyond-a-smaller-stomach.mp4` (this needs FFmpeg installed), then update the transcript in `assets/videos.js` to match. This video has no sound and no subtitles (`captions: false`), because all of its text is on screen.
 
 Only switch a video on after its file is in the folder. Until then patients see nothing in its place, and the written content is complete without it. In local preview a dashed box marks each empty video slot. Patients never see that box.
 

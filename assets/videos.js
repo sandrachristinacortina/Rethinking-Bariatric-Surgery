@@ -6,6 +6,7 @@
         An optional poster image goes in the same folder as <id>.jpg.
      2. Below, set available: true, set poster: true if you added a poster,
         and paste the full narration into transcript (one paragraph per array item).
+        For a silent video with its text on screen, add captions: false and skip the .vtt file.
 
    While available is false, patients see nothing in the video's place.
    The written content on each page is complete without the videos. */
@@ -17,6 +18,7 @@ window.RBS_VIDEOS = {
       caption: "How the understanding of bariatric surgery has changed. 45 seconds, no sound.",
       available: true,
       poster: true,
+      captions: false, // no sound, and all text is on screen, so no subtitles are shown
       transcript: [
         "This animation has no sound. It opens with the title: Beyond a Smaller Stomach. A new way to understand an established treatment.",
         "A drawing of a stomach appears with a bracket marking its size. The old explanation: a smaller stomach holds less food. That is part of the story, but not all of it.",
