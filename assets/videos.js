@@ -6,6 +6,7 @@
         An optional poster image goes in the same folder as <id>.jpg.
      2. Below, set available: true, set poster: true if you added a poster,
         and paste the full narration into transcript (one paragraph per array item).
+        The transcript is the words of the video only. Do not describe the pictures.
         For a silent video with its text on screen, add captions: false and skip the .vtt file.
 
    While available is false, patients see nothing in the video's place.
@@ -20,10 +21,12 @@ window.RBS_VIDEOS = {
       poster: true,
       captions: false, // no sound, and all text is on screen, so no subtitles are shown
       transcript: [
-        "A drawing of a stomach appears with a bracket marking its size. The old explanation: a smaller stomach holds less food. That is part of the story, but not all of it.",
-        "The picture widens to show the small intestine and the brain. Coloured dots travel along a dotted line from the intestine up to the brain. What we know now: surgery also changes the conversation between gut and brain. Hormone signals from the digestive system travel to the brain.",
-        "Three tiles appear. These signals help regulate appetite, fullness and metabolic health.",
-        "The animation ends with: Surgery is a treatment. Not a measure of how hard someone has tried. General education. Not a substitute for individual medical advice."
+        "Beyond a Smaller Stomach. A new way to understand an established treatment.",
+        "The old explanation: a smaller stomach holds less food. That is part of the story. But not all of it.",
+        "What we know now: surgery also changes the conversation between gut and brain. Hormone signals from the digestive system travel to the brain.",
+        "Why it matters: these signals help regulate appetite, fullness and metabolic health.",
+        "Surgery is a treatment. Not a measure of how hard someone has tried.",
+        "General education. Not a substitute for individual medical advice."
       ]
     },
     "gut-brain-conversation": {

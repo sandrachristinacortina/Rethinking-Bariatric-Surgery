@@ -19,7 +19,7 @@ Narration below is an outline, not a final script. Final narration needs physici
 
 - One WebVTT file per video, English, named `<id>.vtt`. Captions carry all narration and name any meaningful sound.
 - Cues of one or two lines, about 32 characters per line, on screen at least 1.5 seconds, placed so they do not cover labels.
-- The transcript is the narration plus a short description of anything shown but not said (for example, "A dotted line of signals travels from the intestine to the brain"). Paste it into `assets/videos.js`.
+- The transcript is the words of the video only: the narration, or the on-screen text for a silent video. Do not describe the pictures. Paste it into `assets/videos.js`.
 - If a video has no narration, the `.vtt` file still exists and describes the on-screen text.
 
 ---
