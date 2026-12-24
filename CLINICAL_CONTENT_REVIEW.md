@@ -1,0 +1,90 @@
+# Clinical Content Review
+
+**Resource:** Rethinking Bariatric Surgery (Cortina Weight Medicine)
+**Status:** Draft. **Not yet reviewed or approved by a physician.** Do not publish until the items under "For physician review" are resolved.
+**Sources checked:** December 24, 2026.
+
+## How to read this
+
+- Patient-facing wording was taken from the project brief as written. Nothing in it was changed after checking sources.
+- "Verified" means the claim was found in the named source on the date checked. It does not mean a physician has approved the wording.
+- Source dates are the dates printed on the source. "Not shown" means the page carries no date. No date has been guessed.
+- No numbers for weight change, complication rates, wait times or referral thresholds appear on the patient pages.
+
+## For physician review (start here)
+
+| # | Module | Issue | Why it matters | Suggested decision |
+|---|---|---|---|---|
+| 1 | 6 | **Referral criteria differ between BC sources.** HealthLink BC lists different thresholds from those the Richmond and Victoria programs publish themselves, and the two programs differ from each other (age limits, BMI thresholds, who may refer). | The pages deliberately state no criteria and link to the programs. Linking to HealthLink BC may show patients criteria that the programs no longer use. | Decide whether to keep the HealthLink BC link, or link only to the two programs. |
+| 2 | 3, 5 | **Obesity medication after surgery.** The brief's wording ("Some people use medication … after surgery"; "Some people benefit from obesity medication after surgery. These treatments can be used together when appropriate.") rests mainly on a 2020 Obesity Canada statement about retrospective reports. The 2025 pharmacotherapy update makes no recommendation on post-surgical use. Neither BC program's material mentions it. | The wording is cautious but the guideline support is thin. | Confirm the wording reflects current practice, or soften to "may be considered". |
+| 3 | 5 | **"Lifelong follow-up".** Lifelong supplementation and monitoring are well supported. The BC programs themselves follow patients for about 18 months (Victoria) to 2 years (Richmond); after that, follow-up moves to primary care. | Patients may assume the surgical program follows them for life. | Consider adding one sentence on who provides long-term follow-up. |
+| 4 | 5 | **"Mobility" benefit card.** Obesity Canada's wording covers quality of life and functioning. "Increased mobility" appears only in the Richmond program manual. | Weaker sourcing than the other five cards. | Confirm, reword or remove. |
+| 5 | 5 | **Sleep apnea benefit.** Supported, but the Obesity Canada chapter notes "limited high-level evidence". The card already says "may improve" and that some people still need treatment. | Wording check only. | Confirm. |
+| 6 | 5 | **"Complications associated with anaesthesia"** is not stated as a bariatric-specific risk in any source checked. Bleeding and infection appear in program materials, not the guideline chapters. | General surgical knowledge, not sourced here. | Confirm as standard consent content. |
+| 7 | 4 | **Costs patients may pay.** The page says surgery "may still involve ongoing costs, such as nutritional supplements, travel and time away from work". Program documents also mention accommodation, protein supplements and (Victoria) a purchased pre-operative liquid diet. Body-contouring surgery is generally not MSP-covered. | The page is accurate but not complete. | Decide whether to name these extra costs. |
+| 8 | 4 | **"Appropriately selected patients can receive publicly funded bariatric surgery".** Verified. The Richmond program adds that surgery also depends on operating-room time and that completing orientation does not guarantee surgery. Published waits are long. | Access is real but not quick. Wait times are deliberately not stated on the page. | Decide whether to mention that waits can be long, without a number. |
+| 9 | 2 | **Procedures shown.** The diagrams cover sleeve gastrectomy and Roux-en-Y gastric bypass. Richmond also offers SADI-S and BPD-DS. The page says "Other procedures exist." | Completeness. | Confirm two procedures are enough for this audience. |
+| 10 | 2 | **Diagram choices.** (a) The "after surgery" gut–brain view draws a narrower stomach as one example. (b) The bypass diagram shows the food limb passing in front of the bypassed stomach. (c) Signalling is shown as "stronger" after surgery; the reviews support higher post-meal GLP-1 and PYY after both procedures, with a causal role for weight change still unproven. | Accuracy of the illustrations and of "stronger". | Review the three diagrams and the before/after text on screen. |
+| 11 | 2 | **Text added beside the diagrams** (not in the brief): the organ descriptions in the anatomy keys, and "GLP-1 … is also involved in blood sugar control". | New wording. | Review. |
+| 12 | 6 | **Text added in the three-stage diagram** (not in the brief): the short "What this involves" explanation under each stage. | New wording. | Review. |
+| 13 | 7 | **Feedback for "I am still unsure".** The brief gave feedback for four of the five readiness options. The fifth was written to match: "Feeling unsure is reasonable. You do not need to make a decision now. Talking through your questions with your healthcare provider may help." | New wording. | Review. |
+| 14 | 1, 5 | **Module 1 feedback uses "Exactly."** for one option, as the brief specifies. Nothing is marked right or wrong, but this one reply affirms. | Tone. | Confirm. |
+| 15 | All | **Module lead-in sentences** under each title, and the short descriptions on the module cards, were written for this resource. | New wording. | Review. |
+| 16 | Landing | **Clinic phone number** (604 704 4057) and the drsandracortina.com link were carried over from the GLP-1 guide. | Confirm they apply here. | Confirm. |
+
+## Claim-by-claim table
+
+| Module | Claim (as shown to patients) | Source | Source date | Checked | Qualifications | Status |
+|---|---|---|---|---|---|---|
+| 1 | Obesity is a chronic disease influenced by biology that regulates appetite, fullness and weight. | Obesity Canada Adult CPG, landing page: "Obesity is a chronic, progressive and relapsing disease". | Not shown (landing page) | 2026-12-24 | — | Verified |
+| 1 | Bariatric surgery is an established treatment for obesity. | Obesity Canada CPG, *Bariatric Surgery: Surgical Options and Outcomes*. | Aug 4, 2020 | 2026-12-24 | — | Verified |
+| 2 | Surgery can change release of appetite and fullness hormones, including GLP-1 and PYY. | Mulla, Middelbeek, Patti. *Ann N Y Acad Sci* 2018;1411(1):53–64 (PMC5788713). Hutch, Sandoval. *Endocrinology* 2017;158(12):4139–4151 (PMC5711387). Holst et al. *Surg Obes Relat Dis* 2018;14(5):708–714 (PMC5974695). | 2018; 2017; 2018 | 2026-12-24 | Holst covers bypass only. After sleeve, post-meal GLP-1 rises but fasting levels do not. Some reports find a larger rise after bypass. All three reviews treat the causal role as unproven. A 2024 correction to Hutch & Sandoval exists and was not read. | Verified with qualifications |
+| 2 | Effects are "not simply the result of having a smaller stomach"; they also involve anatomy and other mechanisms. | Same three reviews. | As above | 2026-12-24 | Reviews also cite bile acids, microbiome and nerve signalling. | Verified |
+| 2 | Sleeve gastrectomy removes a large part of the stomach; intestines are not rerouted. | Island Health orientation booklet (attached PDF); Richmond manual (attached PDF); Obesity Canada *Surgical Options*. | Booklet rev. May 2020; manual 8th ed. May 2021; Aug 4, 2020 | 2026-12-24 | — | Verified |
+| 2 | Gastric bypass creates a small pouch connected to a different part of the small intestine. The bypassed stomach stays in the body. | Same as above. | As above | 2026-12-24 | — | Verified |
+| 3 | GLP-1-based medications activate the same receptor pathway that is affected by surgery; the treatments share some mechanisms but are not identical. | Obesity Canada CPG *Pharmacotherapy* (describes GLP-1 receptor agonist action); Holst 2018; Mulla 2018. | Aug 11, 2025; 2018 | 2026-12-24 | The surgery-to-medication comparison comes from the review papers, not the guideline. Overlap is partial. | Verified with qualifications |
+| 3 | Lifelong nutritional supplementation is required after surgery; follow-up and long-term management are required for both treatments. | Obesity Canada CPG *Postoperative Management*; *Pharmacotherapy*. | Aug 4, 2020; Aug 11, 2025 | 2026-12-24 | — | Verified |
+| 3, 5 | Some people use or benefit from obesity medication after surgery. | Obesity Canada CPG *Postoperative Management*. | Aug 4, 2020 | 2026-12-24 | Based on retrospective reports. Not addressed in the 2025 update. | Partly verified. Review item 2 |
+| 4 | MSP is British Columbia's public health insurance program. | Government of BC, Medical Services Plan page. | Dec 19, 2024 | 2026-12-24 | — | Verified |
+| 4 | Appropriately selected patients can receive publicly funded bariatric surgery in BC; coverage does not depend on private drug insurance. | VCH Richmond clinic page ("MSP covers the consultation and bariatric operations offered by our program"); Island Health ("Both surgeries are covered by MSP"); HealthLink BC listing. | VCH not shown; Island Health Sep 2, 2026; HealthLink not shown | 2026-12-24 | Applies to BC residents and to operations the programs offer. Surgery is not guaranteed after referral. | Verified |
+| 4 | Surgery may involve ongoing costs such as supplements, travel and time away from work. | Richmond manual (travel, accommodation, supplements); Island Health pre-surgery booklet. | Manual 8th ed. May 2021 (attached); booklet date not confirmed | 2026-12-24 | "Time away from work" is not stated in the sources. Other costs exist. | Partly verified. Review item 7 |
+| 4 | Prescription coverage can change with job change, retirement or plan changes. | General statement. Not checked against a source. | — | — | — | Not verified. Physician judgement |
+| 5 | Benefits: blood sugar and type 2 diabetes remission in some people; sleep apnea; blood pressure and cardiovascular risk; liver fat; quality of life. | Obesity Canada CPG *Surgical Options and Outcomes*. | Aug 4, 2020 | 2026-12-24 | Remission "in some cases". Sleep apnea evidence limited. Cardiovascular evidence is largely observational. | Verified with qualifications |
+| 5 | Benefit: mobility and joint symptoms. | Richmond manual lists increased mobility. | 8th ed. May 2021 (attached) | 2026-12-24 | Not in guideline wording. | Partly verified. Review item 4 |
+| 5 | Short-term risks: bleeding, infection, blood clots, leaks, anaesthesia complications, rare life-threatening complications. | Obesity Canada CPG surgery chapters (leak, clots, mortality); Richmond manual and Island Health booklet (bleeding, infection). | Aug 4, 2020; program PDFs as above | 2026-12-24 | Anaesthesia risk not found in sources. | Verified except anaesthesia. Review item 6 |
+| 5 | Long-term risks: nutritional deficiencies, digestive symptoms, reflux after sleeve, ulcers and internal hernias after bypass, dumping syndrome, low blood sugar after meals, further procedures. | Obesity Canada CPG *Surgical Options* (Table 1) and *Postoperative Management*; Island Health booklet. | Aug 4, 2020; rev. May 2020 | 2026-12-24 | — | Verified |
+| 5 | Weight can return after surgery; obesity remains chronic; surgery is not a cure. | Obesity Canada CPG *Postoperative Management*; Richmond manual. | Aug 4, 2020; May 2021 | 2026-12-24 | — | Verified |
+| 5 | Lifelong vitamins, bloodwork and medical follow-up. | Obesity Canada CPG *Postoperative Management* and *Surgical Options*; Richmond manual. | Aug 4, 2020; May 2021 | 2026-12-24 | Program follow-up is time-limited. | Verified. Review item 3 |
+| 5 | Sleeve gastrectomy permanently removes part of the stomach; surgery should be approached as generally permanent. | Program PDFs; Obesity Canada *Surgical Options*. | As above | 2026-12-24 | Statement on revision or reversal of other procedures is general and was not individually checked. | Partly verified |
+| 5 | FAQ answers on enjoying food, hunger, expected weight change and recovery time. | General statements with no numbers. | — | — | Not individually checked against a source. | Not verified. Physician judgement |
+| 6 | Meeting referral criteria leads to assessment, not automatically to surgery; a multidisciplinary team assesses suitability. | VCH Richmond page ("does not guarantee surgery"); Island Health ("Not everyone who is seen by the program will go on to have surgery"); Obesity Canada CPG *Selection & Pre-Operative Workup*. | Not shown; Sep 2, 2026; Aug 4, 2020 | 2026-12-24 | — | Verified |
+| 6 | What the team may consider (10 items). | Obesity Canada CPG *Selection & Pre-Operative Workup*; program materials. | Aug 4, 2020 | 2026-12-24 | List is from the brief; matched in general terms, not item by item. | Partly verified |
+| 6 | Program links. | VCH: `vch.ca/en/service/richmond-metabolic-and-bariatric-surgery-clinic`. Island Health: `islandhealth.ca/services/surgery/bariatric-surgery`. HealthLink BC listing. | — | 2026-12-24 | The two addresses in the brief now redirect to these. All resolve. | Verified. Review item 1 |
+| 6 | No BMI thresholds, age limits or wait times are shown. | — | — | — | Deliberate. Sources conflict. | By design |
+| 7 | No clinical claims. Decision-aid feedback is from the brief, plus one added line. | — | — | — | — | Review item 13 |
+
+## Sources used
+
+- Obesity Canada. *Canadian Adult Obesity Clinical Practice Guidelines.* Chapters: Bariatric Surgery: Selection & Pre-Operative Workup (v1, Aug 4, 2020); Surgical Options and Outcomes (v1, Aug 4, 2020); Postoperative Management (v1, Aug 4, 2020); Pharmacotherapy (v3, Aug 11, 2025). https://obesitycanada.ca/healthcare-professionals/adult-clinical-practice-guideline/
+- Vancouver Coastal Health. Richmond Metabolic and Bariatric Surgery Clinic. https://www.vch.ca/en/service/richmond-metabolic-and-bariatric-surgery-clinic
+- Vancouver Coastal Health. *Richmond Metabolic & Bariatric Surgery Patient Manual*, 8th edition, May 2021 (supplied PDF).
+- Island Health. Bariatric Surgery. https://www.islandhealth.ca/services/surgery/bariatric-surgery
+- Island Health. *Bariatric Program Orientation Class Booklet*, rev. May 2020 (supplied PDF).
+- HealthLink BC. Metabolic and Bariatric Surgery Program. https://www.healthlinkbc.ca/find-care/find-health-services/program/metabolic-and-bariatric-surgery-program
+- Government of British Columbia. Medical Services Plan. https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp
+- Holst JJ, et al. *Surg Obes Relat Dis.* 2018;14(5):708–714. PMC5974695.
+- Mulla CM, Middelbeek RJW, Patti ME. *Ann N Y Acad Sci.* 2018;1411(1):53–64. PMC5788713.
+- Hutch CR, Sandoval D. *Endocrinology.* 2017;158(12):4139–4151. PMC5711387.
+
+## Limits of this check
+
+- The two supplied program PDFs are from 2020 and 2021. Current program web pages were used where they differ.
+- Guideline chapters were searched by keyword, not read end to end. Numbers in the *Surgical Options* Table 1 were not verified and are not used.
+- No BC source was found for specialist referral, for other public bariatric programs in BC, or for current pre-operative diet costs.
+- The VCH and HealthLink BC pages show no "last updated" date.
+
+## Approval record
+
+| Reviewer | Date | Scope | Outcome |
+|---|---|---|---|
+| *(none yet)* | | | |
