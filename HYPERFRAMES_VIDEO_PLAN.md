@@ -94,7 +94,7 @@ Narration below is an outline, not a final script. Final narration needs physici
 
 ## 3. `sleeve-versus-bypass`
 
-> **Status: produced.** The finished video differs from the outline below. It is titled "Sleeve, Bypass and SADI-S", runs 64 seconds, is silent with on-screen text, and shows four drawings in turn: before surgery, sleeve gastrectomy, Roux-en-Y gastric bypass and SADI-S. Source: `animations/sleeve-versus-bypass/index.html`.
+> **Status: produced.** The finished video differs from the outline below. It is titled "Sleeve, Bypass and SADI-S", runs 92 seconds, is silent with on-screen text, and shows four drawings in turn: before surgery, sleeve gastrectomy, Roux-en-Y gastric bypass and SADI-S. After each procedure it shows the hormone changes and the average percentage of body weight lost. Source: `animations/sleeve-versus-bypass/index.html`.
 
 - **Module:** 2, More than a smaller stomach
 - **Duration:** 60 seconds

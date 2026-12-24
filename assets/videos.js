@@ -33,7 +33,7 @@ window.RBS_VIDEOS = {
     },
     "sleeve-versus-bypass": {
       title: "Sleeve, Bypass and SADI-S",
-      caption: "How three procedures change the digestive system. 64 seconds, no sound.",
+      caption: "How three procedures change the digestive system, hormones and weight. 92 seconds, no sound.",
       available: true,
       poster: true,
       captions: false, // no sound, and all text is on screen, so no subtitles are shown
@@ -41,10 +41,14 @@ window.RBS_VIDEOS = {
         "Sleeve, Bypass and SADI-S. How three procedures change the digestive system.",
         "Before surgery: food travels through the stomach, then the small intestine. Along the way, the gut sends fullness signals to the brain.",
         "Sleeve gastrectomy: a large part of the stomach is removed. A narrow, sleeve-shaped stomach remains. The intestines are not rerouted.",
+        "Sleeve gastrectomy, hormones: ghrelin, the hunger hormone, falls. GLP-1 and PYY, fullness hormones, rise after meals. About 25% of body weight lost, on average.",
         "Roux-en-Y gastric bypass: a small pouch is joined to a lower part of the small intestine. The bypassed stomach stays in the body. Its digestive juices rejoin the food lower down.",
+        "Gastric bypass, hormones: GLP-1 and PYY, fullness hormones, rise strongly after meals. Ghrelin, the hunger hormone, is not lowered in the same way. About 30% of body weight lost, on average.",
         "SADI-S: a sleeve, plus one new connection lower in the small intestine. Food bypasses a long section of intestine. Digestive juices join it further down.",
+        "SADI-S, hormones: GLP-1, a fullness hormone, rises strongly after meals. Ghrelin, the hunger hormone, falls. About 35 to 40% of body weight lost, on average. Newer procedure. Fewer studies so far.",
         "Different anatomy. Each one also changes the signals between gut and brain.",
         "A bariatric care team can explain which procedures a program offers.",
+        "Weight-loss figures are averages from published studies. Individual results vary.",
         "General education. Not a substitute for individual medical advice."
       ]
     },
