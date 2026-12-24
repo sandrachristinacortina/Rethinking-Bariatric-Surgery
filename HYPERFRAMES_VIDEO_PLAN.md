@@ -58,6 +58,8 @@ Narration below is an outline, not a final script. Final narration needs physici
 
 ## 2. `gut-brain-conversation`
 
+> **Status: dropped.** Its slot was removed from Module 2 at Dr. Cortina's request; the Module 1 video covers this topic. The outline below is kept for reference only.
+
 - **Module:** 2, More than a smaller stomach
 - **Duration:** 60 seconds
 - **Learning objective:** The viewer can describe, in simple terms, that the gut releases hormones after a meal that signal the brain, and that surgery can change this signalling.

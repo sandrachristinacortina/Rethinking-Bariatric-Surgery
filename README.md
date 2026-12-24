@@ -57,8 +57,8 @@ Open the module's `.html` file in a text editor and change the text between the 
 
 ## Adding the HyperFrames videos
 
-1. Export each video as MP4 and name it with its id, for example `gut-brain-conversation.mp4`.
-2. Put it in `assets/videos/bariatric-education/` together with its captions file (`gut-brain-conversation.vtt`). A poster image is optional (`gut-brain-conversation.jpg`).
+1. Export each video as MP4 and name it with its id, for example `overlapping-biology.mp4`.
+2. Put it in `assets/videos/bariatric-education/` together with its captions file (`overlapping-biology.vtt`). A poster image is optional (`overlapping-biology.jpg`).
 3. In `assets/videos.js`, find that video and set `available: true`. Set `poster: true` if you added a poster. Paste the narration into `transcript`, one paragraph per quoted line.
 4. Preview the page and play the video with captions on.
 

@@ -31,13 +31,6 @@ window.RBS_VIDEOS = {
         "General education. Not a substitute for individual medical advice."
       ]
     },
-    "gut-brain-conversation": {
-      title: "The Gut–Brain Conversation",
-      caption: "How hormones from the digestive system communicate with the brain after a meal. About 60 seconds.",
-      available: false,
-      poster: false,
-      transcript: []
-    },
     "sleeve-versus-bypass": {
       title: "Sleeve, Bypass and SADI-S",
       caption: "How three procedures change the digestive system. 64 seconds, no sound.",
