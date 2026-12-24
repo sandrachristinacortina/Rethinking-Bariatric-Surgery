@@ -20,7 +20,6 @@ window.RBS_VIDEOS = {
       poster: true,
       captions: false, // no sound, and all text is on screen, so no subtitles are shown
       transcript: [
-        "This animation has no sound. It opens with the title: Beyond a Smaller Stomach. A new way to understand an established treatment.",
         "A drawing of a stomach appears with a bracket marking its size. The old explanation: a smaller stomach holds less food. That is part of the story, but not all of it.",
         "The picture widens to show the small intestine and the brain. Coloured dots travel along a dotted line from the intestine up to the brain. What we know now: surgery also changes the conversation between gut and brain. Hormone signals from the digestive system travel to the brain.",
         "Three tiles appear. These signals help regulate appetite, fullness and metabolic health.",
