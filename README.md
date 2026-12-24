@@ -19,12 +19,12 @@ A patient education resource from Cortina Weight Medicine. It helps adults who a
 | `assets/site.css` | Shared Cortina Weight Medicine styles, copied unchanged from the GLP-1 guide |
 | `assets/course.css` | Styles for this resource only |
 | `assets/course.js` | Progress, estimator, decision aid and video player |
-| `assets/videos.js` | Settings for the five videos (the only file to edit when a video is ready) |
+| `assets/videos.js` | Settings for the four videos (the only file to edit when a video is ready) |
 | `assets/videos/bariatric-education/` | Where video, caption and poster files go |
 | `animations/` | HyperFrames source for each finished video (edit here, then re-render) |
 | `_headers` | Security headers for Cloudflare Pages |
 | `tests/` | Automated browser checks |
-| `HYPERFRAMES_VIDEO_PLAN.md` | Storyboards for the five videos |
+| `HYPERFRAMES_VIDEO_PLAN.md` | Storyboards for the videos (one was dropped) |
 | `CLINICAL_CONTENT_REVIEW.md` | Every clinical claim, its source and what needs physician review |
 
 It is plain HTML, CSS and JavaScript. There is no build step, framework, database or server code.
