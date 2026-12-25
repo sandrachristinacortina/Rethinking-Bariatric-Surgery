@@ -497,3 +497,9 @@ textarea {
 @media (min-width: 40rem) { .proc-facts { grid-template-columns: 12rem 1fr; align-items: center; gap: 1.5rem; } }
 .proc-hormones li { padding-left: 0; } .proc-hormones li::before, .proc-hormones li::marker { content: none; display: none; }
 .answer > p + p { margin-top: 0.75rem; }
+
+/* Landing page: outlined box that points readers to a starting place */
+.start-box { position: relative; padding: clamp(1.5rem, 4vw, 2.25rem) clamp(1rem, 3vw, 2rem) clamp(1.1rem, 3vw, 2rem); border: 3px solid var(--brand); border-radius: var(--radius, 1.25rem); background: color-mix(in oklab, var(--brand) 6%, var(--surface)); }
+.start-box .section-head { margin-top: 0; }
+.start-tag { position: absolute; top: 0; left: clamp(1rem, 3vw, 2rem); transform: translateY(-50%); margin: 0; padding: 0.3rem 0.9rem; border-radius: 999px; background: var(--brand); color: #fff; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.4; }
+@media print { .start-box { border-width: 1px; background: none; } .start-tag { display: none; } }
