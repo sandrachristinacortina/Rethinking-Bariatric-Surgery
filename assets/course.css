@@ -44,7 +44,8 @@ button.btn { cursor: pointer; }
 .hero-art .tube-eso { fill: none; stroke: #ffb199; stroke-width: 19; stroke-linecap: round; }
 .hero-art .sig { fill: none; stroke: #16302f; stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1 11; }
 .hero-art .dots circle { stroke: #16302f; stroke-width: 2.5; }
-.hero-art .lbl { font-family: inherit; font-weight: 700; font-size: 19px; fill: var(--ink); }
+.hero-art .lbl { font-family: inherit; font-weight: 700; font-size: 18px; fill: #16302f; }
+.hero-art .lbl-bg { fill: #fff; stroke: #16302f; stroke-width: 2; }
 
 .pathways { padding-bottom: clamp(2rem, 5vw, 3.5rem); }
 .path-grid { display: grid; gap: 1rem; }
