@@ -128,6 +128,8 @@ Narration below is an outline, not a final script. Final narration needs physici
 
 ## 4. `overlapping-biology`
 
+> **Status: produced.** The finished video is titled "Different Treatments. Overlapping Biology.", runs 62 seconds and is silent with on-screen text. It follows the outline below, with a short opening scene introducing GLP-1 and a scene on using medication before, after or instead of surgery. Source: `animations/overlapping-biology/index.html`.
+
 - **Module:** 3, Different treatments. Overlapping biology.
 - **Duration:** 45–60 seconds
 - **Learning objective:** The viewer understands that surgery and incretin-based medications reach some of the same appetite-regulating pathways, without being the same treatment.

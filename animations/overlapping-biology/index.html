@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>Different Treatments. Overlapping Biology.</title>
+<style>
+  :root {
+    --bg: #f7f9fd;
+    --surface: #ffffff;
+    --ink: #16302f;
+    --muted: #41595a;
+    --line: #d5dbee;
+    --teal: #0a7f7a;
+    --aqua: #1eeee7;
+    --lav: #d9e0f8;
+    --coral: #ff6b4a;
+    --sun: #ffb703;
+    --pink: #e0468f;
+    --violet: #7a5cf0;
+    --green: #2fb673;
+    --serif: ui-serif, Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); }
+  #root {
+    position: relative; width: 1920px; height: 1080px; overflow: hidden;
+    background:
+      radial-gradient(900px 700px at 4% 0%, #c9fbf8 0%, transparent 62%),
+      radial-gradient(800px 640px at 100% 4%, #ffe6b8 0%, transparent 60%),
+      radial-gradient(900px 700px at 96% 100%, #e3d9ff 0%, transparent 60%),
+      radial-gradient(760px 600px at 0% 100%, #ffd9e8 0%, transparent 60%),
+      var(--bg);
+    color: var(--ink); font-family: var(--sans);
+  }
+  .clip { position: absolute; inset: 0; }
+  h1, h2 { font-family: var(--serif); font-weight: 600; margin: 0; letter-spacing: -0.01em; }
+  p { margin: 0; }
+
+  /* Floating colour shapes (always present, drift slowly) */
+  .orb { position: absolute; border-radius: 50%; opacity: 0.85; }
+  #orb1 { left: 26px; top: 24px; width: 120px; height: 120px; background: var(--sun); }
+  #orb2 { left: 1800px; top: 40px; width: 84px; height: 84px; background: var(--pink); }
+  #orb3 { left: 1760px; top: 930px; width: 140px; height: 140px; background: var(--aqua); }
+  #orb4 { left: 24px; top: 962px; width: 96px; height: 96px; background: var(--violet); }
+  #orb5 { left: 640px; top: 1006px; width: 56px; height: 56px; background: var(--green); }
+  #orb6 { left: 1240px; top: 1004px; width: 64px; height: 64px; background: var(--coral); }
+
+  /* Title */
+  #s-title, #s-close { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 200px; }
+  #s-title .eyebrow { font-size: 40px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+  #s-title h1 { font-size: 140px; line-height: 1.05; margin-top: 36px; }
+  #s-title h1 span { color: var(--teal); }
+  #title-rule { width: 420px; height: 12px; border-radius: 6px; margin-top: 56px; background: linear-gradient(90deg, var(--coral), var(--sun), var(--green), var(--aqua), var(--violet), var(--pink)); }
+  #title-sub { font-size: 56px; color: var(--muted); margin-top: 52px; }
+
+  .step { font-size: 36px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+
+  /* GLP-1 scene */
+  #glp-art { position: absolute; left: 130px; top: 190px; width: 760px; height: 700px; }
+  #glp-art text { font-family: var(--sans); font-weight: 800; fill: var(--ink); }
+  #glp-panel { position: absolute; left: 980px; top: 150px; width: 840px; height: 780px; display: flex; flex-direction: column; justify-content: center; }
+  #glp-panel h2 { font-size: 84px; line-height: 1.1; margin-top: 22px; }
+  #glp-panel .body { font-size: 50px; line-height: 1.32; color: var(--muted); margin-top: 34px; }
+
+  /* Two pathways scene */
+  .head { position: absolute; left: 0; right: 0; top: 56px; text-align: center; font-family: var(--serif); font-weight: 600; font-size: 80px; line-height: 1.1; color: var(--ink); }
+  .tile { position: absolute; top: 180px; width: 700px; height: 280px; box-sizing: border-box; padding: 30px 40px; border-radius: 40px; background: var(--surface); border: 3px solid var(--ink); box-shadow: 0 24px 50px rgb(22 48 47 / 0.12); display: flex; flex-direction: column; justify-content: center; }
+  .tile::before { content: ""; position: absolute; left: 0; top: 34px; bottom: 34px; width: 16px; border-radius: 0 10px 10px 0; }
+  #t-surg { left: 160px; } #t-surg::before { background: linear-gradient(var(--coral), var(--pink)); }
+  #t-med { left: 1060px; } #t-med::before { background: linear-gradient(var(--violet), var(--aqua)); }
+  .tile b { font-family: var(--serif); font-weight: 600; font-size: 56px; line-height: 1.1; }
+  .tile span { font-size: 36px; line-height: 1.25; color: var(--muted); margin-top: 12px; }
+  #lines { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  .flow { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 2 16; }
+  .strand { fill: none; stroke: var(--coral); stroke-width: 5; stroke-linecap: round; }
+  .sig { fill: var(--aqua); stroke: var(--ink); stroke-width: 3; }
+  #shared { position: absolute; left: 270px; top: 730px; width: 1380px; height: 230px; box-sizing: border-box; border-radius: 44px; background: linear-gradient(90deg, #fff1c9, #d9f7ef, #e6e0ff); border: 3px solid var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
+  #shared .step { color: var(--ink); }
+  .pills { display: flex; gap: 22px; }
+  .pill { font-size: 36px; font-weight: 700; line-height: 1; padding: 22px 28px; border-radius: 50px; background: var(--surface); border: 3px solid var(--ink); white-space: nowrap; }
+  .extra { position: absolute; left: 40px; width: 440px; box-sizing: border-box; white-space: nowrap; font-size: 31px; font-weight: 700; line-height: 1; padding: 20px 20px; border-radius: 50px; color: #fff; background: linear-gradient(90deg, var(--coral), var(--pink)); text-align: center; }
+  #x1 { top: 478px; } #x2 { top: 560px; } #x3 { top: 642px; }
+  #notsame { position: absolute; left: 1450px; top: 500px; width: 430px; font-size: 36px; line-height: 1.3; color: var(--ink); font-weight: 600; }
+
+  /* Both legitimate */
+  #s-both, #s-close { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 200px; }
+  #s-both h2 { font-size: 104px; line-height: 1.1; }
+  #both-sub { font-size: 50px; color: var(--muted); margin-top: 34px; }
+  .when { display: flex; gap: 34px; margin-top: 60px; }
+  .when p { font-family: var(--serif); font-weight: 600; font-size: 56px; line-height: 1; padding: 34px 46px; border-radius: 40px; color: var(--ink); border: 3px solid var(--ink); }
+  #w1 { background: #ffe1d6; } #w2 { background: #d9f7ef; } #w3 { background: #e6e0ff; }
+
+  /* Closing */
+  #s-close h2 { font-size: 112px; line-height: 1.1; }
+  #close-2 { font-family: var(--serif); font-weight: 600; font-size: 72px; line-height: 1.15; color: var(--teal); margin-top: 36px; }
+  #close-rule { width: 420px; height: 12px; border-radius: 6px; margin-top: 56px; background: linear-gradient(90deg, var(--coral), var(--sun), var(--green), var(--aqua), var(--violet), var(--pink)); }
+  #close-3 { font-size: 40px; color: var(--muted); margin-top: 50px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-start="0" data-duration="62" data-width="1920" data-height="1080">
+
+  <div id="s-bg" class="clip" data-start="0" data-duration="62" data-track-index="0">
+    <div class="orb" id="orb1"></div><div class="orb" id="orb2"></div><div class="orb" id="orb3"></div>
+    <div class="orb" id="orb4"></div><div class="orb" id="orb5"></div><div class="orb" id="orb6"></div>
+  </div>
+
+  <section id="s-title" class="clip" data-start="0" data-duration="6" data-track-index="1">
+    <p class="eyebrow">Rethinking Bariatric Surgery</p>
+    <h1>Different Treatments. <span>Overlapping Biology.</span></h1>
+    <div id="title-rule"></div>
+    <p id="title-sub">How surgery and newer obesity medications connect</p>
+  </section>
+
+  <section id="s-glp" class="clip" data-start="6" data-duration="10" data-track-index="1">
+    <svg id="glp-art" viewBox="0 0 760 700" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-core" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#8ff5ee"/><stop offset="1" stop-color="#19c9c1"/></radialGradient>
+      </defs>
+      <circle id="ring2" cx="380" cy="350" r="300" fill="none" stroke="#19c9c1" stroke-width="4" stroke-dasharray="4 18" stroke-linecap="round" opacity="0.6"/>
+      <circle id="ring1" cx="380" cy="350" r="232" fill="#d9f7ef" opacity="0.9"/>
+      <circle id="core" cx="380" cy="350" r="168" fill="url(#g-core)" stroke="#16302f" stroke-width="5"/>
+      <text x="380" y="378" text-anchor="middle" font-size="92">GLP-1</text>
+      <g id="sat1"><circle cx="120" cy="150" r="88" fill="#ffe1d6" stroke="#16302f" stroke-width="4"/><text x="120" y="162" text-anchor="middle" font-size="34">Appetite</text></g>
+      <g id="sat2"><circle cx="650" cy="560" r="96" fill="#e6e0ff" stroke="#16302f" stroke-width="4"/><text x="650" y="552" text-anchor="middle" font-size="34">Blood</text><text x="650" y="592" text-anchor="middle" font-size="34">sugar</text></g>
+    </svg>
+    <div id="glp-panel">
+      <p class="step">Start with one hormone</p>
+      <h2>GLP-1 is a natural hormone.</h2>
+      <p class="body" id="glp-body">It is involved in appetite regulation and blood sugar control.</p>
+    </div>
+  </section>
+
+  <section id="s-paths" class="clip" data-start="16" data-duration="29" data-track-index="1">
+    <p class="head" id="h-a">Two pathways. Shared effects.</p>
+    <p class="head" id="h-b">Overlapping. Not identical.</p>
+    <svg id="lines" viewBox="0 0 1920 1080" aria-hidden="true">
+      <path class="flow" id="fl-l" d="M510 460 C510 600 760 590 760 726"/>
+      <path class="flow" id="fl-r" d="M1410 460 C1410 600 1160 590 1160 726"/>
+      <path class="strand" id="st1" d="M260 460 L260 480"/>
+      <path class="strand" id="st2" d="M260 550 L260 562"/>
+      <path class="strand" id="st3" d="M260 632 L260 644"/>
+      <circle class="sig" id="d1" r="13" opacity="0"/><circle class="sig" id="d2" r="13" opacity="0"/><circle class="sig" id="d3" r="13" opacity="0"/>
+      <circle class="sig" id="d4" r="13" opacity="0"/><circle class="sig" id="d5" r="13" opacity="0"/><circle class="sig" id="d6" r="13" opacity="0"/>
+    </svg>
+    <div class="tile" id="t-surg"><b>Bariatric surgery</b><span>Can increase the body&rsquo;s own GLP-1 after meals</span></div>
+    <div class="tile" id="t-med"><b>GLP-1-based medications</b><span>Activate the same receptor pathway</span></div>
+    <div id="shared">
+      <p class="step">Shared effects</p>
+      <div class="pills"><p class="pill" id="pl1">Appetite regulation</p><p class="pill" id="pl2">Earlier fullness</p><p class="pill" id="pl3">Improved metabolic health</p></div>
+    </div>
+    <p class="extra" id="x1">Anatomical changes</p>
+    <p class="extra" id="x2">Other hormonal changes</p>
+    <p class="extra" id="x3">Other metabolic changes</p>
+    <p id="notsame">Surgery produces additional changes that medications do not fully reproduce.</p>
+  </section>
+
+  <section id="s-both" class="clip" data-start="45" data-duration="9" data-track-index="1">
+    <h2 id="both-h">Both are legitimate treatments for obesity.</h2>
+    <p id="both-sub">Some people use medication:</p>
+    <div class="when"><p id="w1">Before surgery</p><p id="w2">After surgery</p><p id="w3">Instead of surgery</p></div>
+  </section>
+
+  <section id="s-close" class="clip" data-start="54" data-duration="8" data-track-index="1">
+    <h2 id="close-1">Different approaches.</h2>
+    <p id="close-2">Same chronic disease.</p>
+    <div id="close-rule"></div>
+    <p id="close-3">General education. Not a substitute for individual medical advice.</p>
+  </section>
+</div>
+
+<script src="gsap.min.js"></script>
+<script>
+  (function () {
+    var tl = gsap.timeline({ paused: true });
+    var rise = function (sel, t, d) {
+      tl.fromTo(sel, { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: d || 0.7, ease: "power2.out" }, t);
+    };
+    var fade = function (sel, t) {
+      tl.to(sel, { opacity: 0, duration: 0.5, ease: "power1.in" }, t);
+    };
+    var pop = function (sel, t) {
+      tl.fromTo(sel, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.6)" }, t);
+    };
+    var draw = function (id, t, d) {
+      var p = document.getElementById(id), L = p.getTotalLength();
+      tl.fromTo(p, { opacity: 0 }, { opacity: 1, duration: d || 0.8, ease: "power1.out" }, t);
+    };
+    var travel = function (dotId, routeId, start, dur) {
+      var dot = document.getElementById(dotId), route = document.getElementById(routeId);
+      var L = route.getTotalLength(), proxy = { p: 0 };
+      tl.to(proxy, { p: 1, duration: dur, ease: "none", onUpdate: function () {
+        var pt = route.getPointAtLength(proxy.p * L);
+        dot.setAttribute("cx", pt.x);
+        dot.setAttribute("cy", pt.y);
+        dot.setAttribute("opacity", Math.max(0, Math.min(1, proxy.p * 10, (1 - proxy.p) * 10)));
+      } }, start);
+    };
+
+    var drift = [[40, -30], [-36, 44], [-44, -36], [36, -40], [30, 34], [-30, -28]];
+    for (var i = 0; i < 6; i++) {
+      tl.fromTo("#orb" + (i + 1), { x: 0, y: 0, scale: 0.9 }, { x: drift[i][0], y: drift[i][1], scale: 1.1, duration: 62, ease: "sine.inOut" }, 0);
+    }
+
+    // Title (0 to 6)
+    tl.fromTo("#title-rule", { scaleX: 0 }, { scaleX: 1, duration: 1, ease: "power2.out" }, 0.3);
+    rise("#title-sub", 0.9);
+    fade("#s-title", 5.5);
+
+    // GLP-1 (6 to 16)
+    tl.fromTo("#core", { scale: 0.6, opacity: 0, transformOrigin: "380px 350px" }, { scale: 1, opacity: 1, duration: 0.9, ease: "back.out(1.5)" }, 6.1);
+    tl.fromTo("#ring1", { scale: 0.7, opacity: 0, transformOrigin: "380px 350px" }, { scale: 1, opacity: 0.9, duration: 1, ease: "power2.out" }, 6.3);
+    tl.fromTo("#ring2", { opacity: 0, rotation: 0, transformOrigin: "380px 350px" }, { opacity: 0.6, rotation: 40, duration: 9.4, ease: "none" }, 6.5);
+    tl.fromTo("#ring1", { scale: 1 }, { scale: 1.06, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 3, transformOrigin: "380px 350px" }, 7.6);
+    rise("#glp-panel", 6.4);
+    rise("#glp-body", 8.6);
+    pop("#sat1", 9.4);
+    pop("#sat2", 10.2);
+    fade("#s-glp", 15.5);
+
+    // Two pathways (16 to 34)
+    tl.set(["#h-b", "#x1", "#x2", "#x3", "#notsame", "#st1", "#st2", "#st3", "#fl-l", "#fl-r", "#shared"], { opacity: 0 }, 0);
+    rise("#h-a", 16.1);
+    tl.fromTo("#t-surg", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 17);
+    tl.fromTo("#t-med", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 19.6);
+    draw("fl-l", 22);
+    draw("fl-r", 22);
+    rise("#shared", 23);
+    var k, t0;
+    for (k = 0; k < 3; k++) {
+      t0 = 23.2 + k * 3.4;
+      travel("d" + (k + 1), "fl-l", t0, 2.6);
+      travel("d" + (k + 4), "fl-r", t0, 2.6);
+    }
+    pop("#pl1", 24.6);
+    pop("#pl2", 26);
+    pop("#pl3", 27.4);
+
+    // Not identical (34 to 45)
+    fade("#h-a", 33.6);
+    rise("#h-b", 34.2);
+    draw("st1", 35.2, 0.5); pop("#x1", 35.4);
+    draw("st2", 36.4, 0.5); pop("#x2", 36.6);
+    draw("st3", 37.6, 0.5); pop("#x3", 37.8);
+    rise("#notsame", 39);
+    travel("d1", "fl-l", 39.6, 2.6);
+    travel("d4", "fl-r", 39.6, 2.6);
+    fade("#s-paths", 44.5);
+
+    // Both legitimate (45 to 54)
+    rise("#both-h", 45.1);
+    rise("#both-sub", 46.6);
+    pop("#w1", 47.6);
+    pop("#w2", 48.5);
+    pop("#w3", 49.4);
+    fade("#s-both", 53.5);
+
+    // Closing (54 to 62)
+    rise("#close-1", 54.1);
+    rise("#close-2", 55.3);
+    tl.fromTo("#close-rule", { scaleX: 0 }, { scaleX: 1, duration: 1, ease: "power2.out" }, 56.4);
+    rise("#close-3", 57.6);
+    tl.to("#s-close", { opacity: 1, duration: 0.01 }, 61.99);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["root"] = tl;
+  })();
+</script>
+</body>
+</html>

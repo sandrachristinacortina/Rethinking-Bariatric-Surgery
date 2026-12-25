@@ -94,6 +94,14 @@ Points to decide:
 - **Comparing procedures.** Showing the three ranges side by side invites a ranking, which the brief asked to avoid. No risks are shown beside them. The UHN sheet lists nutritional risk as low, medium and high respectively.
 - All checks were made from article abstracts and the UHN sheet, not full texts.
 
+### Module 3 video
+
+The *Different Treatments. Overlapping Biology.* video uses the Module 3 page wording almost word for word. Differences to check:
+
+- The medication tile is labelled "GLP-1-based medications" (the page diagram says "Incretin-based obesity medications"). No brand names or devices are shown.
+- The surgery tile says "Can increase the body's own GLP-1 after meals". The page says GLP-1 release "can increase after certain bariatric procedures". Module 2 now says GLP-1 does not rise after a sleeve, so "certain procedures" matters here; the video tile does not carry that qualifier.
+- The three extra changes shown for surgery are "Anatomical changes", "Other hormonal changes" and "Other metabolic changes", from the page sentence "Surgery produces additional anatomical, hormonal and metabolic changes that medications do not fully reproduce."
+
 ## Claim-by-claim table
 
 | Module | Claim (as shown to patients) | Source | Source date | Checked | Qualifications | Status |

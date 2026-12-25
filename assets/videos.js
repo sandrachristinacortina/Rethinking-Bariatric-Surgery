@@ -53,11 +53,21 @@ window.RBS_VIDEOS = {
       ]
     },
     "overlapping-biology": {
-      title: "Overlapping Biology",
-      caption: "Two treatment pathways that reach some of the same appetite-regulating systems. About 45 to 60 seconds.",
-      available: false,
-      poster: false,
-      transcript: []
+      title: "Different Treatments. Overlapping Biology.",
+      caption: "How surgery and newer obesity medications connect. 62 seconds, no sound.",
+      available: true,
+      poster: true,
+      captions: false, // no sound, and all text is on screen, so no subtitles are shown
+      transcript: [
+        "Different Treatments. Overlapping Biology. How surgery and newer obesity medications connect.",
+        "Start with one hormone: GLP-1 is a natural hormone. It is involved in appetite regulation and blood sugar control.",
+        "Two pathways. Shared effects. Bariatric surgery can increase the body's own GLP-1 after meals. GLP-1-based medications activate the same receptor pathway.",
+        "Shared effects: appetite regulation, earlier fullness, improved metabolic health.",
+        "Overlapping. Not identical. Surgery also brings anatomical changes, other hormonal changes and other metabolic changes. Surgery produces additional changes that medications do not fully reproduce.",
+        "Both are legitimate treatments for obesity. Some people use medication before surgery, after surgery or instead of surgery.",
+        "Different approaches. Same chronic disease.",
+        "General education. Not a substitute for individual medical advice."
+      ]
     },
     "surgery-treats-not-cures": {
       title: "Surgery Treats. It Does Not Cure.",

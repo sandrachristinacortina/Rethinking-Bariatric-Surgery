@@ -156,7 +156,7 @@ await p.goto("index.html"); await p.key("Tab");
 ok("keyboard: first Tab reaches skip link", await p.eval(`document.activeElement.className`) === "skip");
 
 // --- videos: nothing for patients when missing
-ok("video: local preview shows dev-only placeholder, no <video>", await (async()=>{ await p.goto("overlapping-biology.html"); return p.eval(`document.querySelectorAll('video').length===0 && document.querySelectorAll('.video-dev').length===1`); })());
+ok("video: local preview shows dev-only placeholder, no <video>", await (async()=>{ await p.goto("life-after-surgery.html"); return p.eval(`document.querySelectorAll('video').length===0 && document.querySelectorAll('.video-dev').length===1`); })());
 
 // --- network: only same-origin GETs for static files
 const reqs = p.requests();
