@@ -65,13 +65,28 @@
         </ul>
       </div>
       <svg class="hero-art" viewBox="0 0 440 380" width="440" height="380" aria-hidden="true">
+        <defs>
+          <linearGradient id="ha-blob" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f7ef"/><stop offset="0.55" stop-color="#fff1c9"/><stop offset="1" stop-color="#e6e0ff"/></linearGradient>
+          <linearGradient id="ha-stomach" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset="1" stop-color="#ff7fa8"/></linearGradient>
+          <linearGradient id="ha-brain" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7a8d0"/><stop offset="1" stop-color="#b9a6ff"/></linearGradient>
+        </defs>
         <ellipse class="blob" cx="225" cy="195" rx="205" ry="170"/>
-        <path class="organ" d="M250 96 C240 62 272 40 304 50 C324 34 364 44 368 70 C388 80 386 112 364 120 C356 134 328 138 312 128 C292 140 256 128 250 96 Z"/>
-        <path class="organ-line" d="M304 50 C298 72 318 82 312 100 M274 84 C284 80 292 88 286 96 M336 68 C344 76 338 88 348 92"/>
-        <path class="organ" d="M112 196 C112 178 132 166 152 168 C184 170 204 200 202 238 C200 280 168 314 126 316 C104 317 86 311 72 303 L72 281 C88 285 96 275 97 257 C98 235 96 215 96 196 Z"/>
-        <path class="organ-line" d="M104 150 L104 196"/>
-        <path class="sig" d="M196 282 C300 280 356 220 330 140"/>
-        <g><circle class="node" cx="214" cy="284" r="9"/><circle class="node" cx="262" cy="270" r="9"/><circle class="node" cx="302" cy="240" r="9"/><circle class="node" cx="326" cy="198" r="9"/><circle class="node" cx="332" cy="156" r="9"/></g>
+        <g transform="translate(-4 92) scale(0.8)">
+          <path class="tube-out" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L214 296"/>
+          <path class="tube-out" d="M140 12 L140 94"/>
+          <path class="tube-gut" d="M100 212 C70 212 52 228 52 254 C52 282 72 296 100 296 L214 296"/>
+          <path class="tube-eso" d="M140 12 L140 94"/>
+          <path class="stomach" d="M151 92 C151 70 175 56 200 58 C240 60 264 98 262 146 C260 198 220 240 166 242 C140 243 116 236 100 226 L100 198 C118 202 130 190 131 168 C132 140 129 115 129 92 Z"/>
+          <path class="fold" d="M176 96 C196 104 208 128 204 156 M158 150 C170 168 168 190 152 204"/>
+        </g>
+        <g transform="translate(-8 -6) scale(1.06)">
+          <path class="brain" d="M250 96 C240 62 272 40 304 50 C324 34 364 44 368 70 C388 80 386 112 364 120 C356 134 328 138 312 128 C292 140 256 128 250 96 Z"/>
+          <path class="fold" d="M304 50 C298 72 318 82 312 100 M274 84 C284 80 292 88 286 96 M336 68 C344 76 338 88 348 92"/>
+        </g>
+        <path class="sig" d="M210 250 C300 262 362 220 338 146"/>
+        <g class="dots"><circle cx="238" cy="252" r="10" fill="#ff6b4a"/><circle cx="278" cy="246" r="10" fill="#ffb703"/><circle cx="314" cy="228" r="10" fill="#2fb673"/><circle cx="338" cy="200" r="10" fill="#1eeee7"/><circle cx="344" cy="166" r="10" fill="#7a5cf0"/></g>
+        <text class="lbl" x="150" y="372" text-anchor="middle">Stomach</text>
+        <text class="lbl" x="325" y="28" text-anchor="middle">Brain</text>
       </svg>
     </div>
   </section>

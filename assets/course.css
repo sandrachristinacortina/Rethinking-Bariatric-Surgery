@@ -35,10 +35,16 @@ button.btn { cursor: pointer; }
   font-size: 0.95rem; font-weight: 600;
 }
 .meta-row svg { color: var(--brand); flex: none; }
-.hero-art .node { fill: var(--brand); }
-.hero-art .organ { fill: var(--surface); stroke: var(--brand); stroke-width: 3; stroke-linejoin: round; }
-.hero-art .organ-line { fill: none; stroke: var(--brand); stroke-width: 3; stroke-linecap: round; }
-.hero-art .sig { fill: none; stroke: var(--brand); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 1 12; }
+.hero-art .blob { fill: url(#ha-blob); }
+.hero-art .stomach { fill: url(#ha-stomach); stroke: #16302f; stroke-width: 3.5; stroke-linejoin: round; }
+.hero-art .brain { fill: url(#ha-brain); stroke: #16302f; stroke-width: 3; stroke-linejoin: round; }
+.hero-art .fold { fill: none; stroke: #16302f; stroke-width: 2.5; stroke-linecap: round; opacity: 0.55; }
+.hero-art .tube-out { fill: none; stroke: #16302f; stroke-width: 26; stroke-linecap: round; stroke-linejoin: round; }
+.hero-art .tube-gut { fill: none; stroke: #ffd166; stroke-width: 19; stroke-linecap: round; stroke-linejoin: round; }
+.hero-art .tube-eso { fill: none; stroke: #ffb199; stroke-width: 19; stroke-linecap: round; }
+.hero-art .sig { fill: none; stroke: #16302f; stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1 11; }
+.hero-art .dots circle { stroke: #16302f; stroke-width: 2.5; }
+.hero-art .lbl { font-family: inherit; font-weight: 700; font-size: 19px; fill: var(--ink); }
 
 .pathways { padding-bottom: clamp(2rem, 5vw, 3.5rem); }
 .path-grid { display: grid; gap: 1rem; }
