@@ -106,3 +106,10 @@ Each prints PASS or FAIL lines and a total. The contrast test prints "ok" for ea
 4. Open the live address and run through each module once.
 
 Nothing has been pushed, merged or deployed.
+
+
+## Version stamps on the style and script files
+
+Each page loads its four shared files with a short stamp on the end, for example `assets/course.css?v=9cc28d81`. The stamp makes browsers fetch a new copy when the file changes. Without it, a returning visitor can see a new page with an old stylesheet for a while, which makes graphics turn black and boxes disappear.
+
+After editing `site.css`, `course.css`, `videos.js` or `course.js`, change that file's stamp in all eight pages to any new value of eight characters using only 0-9 and a-f.

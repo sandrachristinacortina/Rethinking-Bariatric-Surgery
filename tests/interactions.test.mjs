@@ -162,8 +162,9 @@ ok("video: local preview shows dev-only placeholder, no <video>", await (async()
 const reqs = p.requests();
 const off = reqs.filter(r => !r.startsWith("GET " + BASE) && !r.startsWith("GET blob:") && !r.startsWith("GET about:") && !r.startsWith("GET data:"));
 ok(`network: all ${reqs.length} requests were same-origin GETs of static files (no POST, no third party)`, off.length === 0, off.join(" | "));
-const withQ = reqs.filter(r => r.includes("?"));
-ok("network: no request carried a query string", withQ.length === 0, withQ.join("|"));
+// The only query string allowed is the version stamp on the site's own style and script files.
+const withQ = reqs.filter(r => r.includes("?") && !/\/assets\/[a-z]+\.(css|js)\?v=[0-9a-f]{8}$/.test(r));
+ok("network: no request carried a query string (other than asset version stamps)", withQ.length === 0, withQ.join("|"));
 ok("console: no errors or warnings across the run", p.errors().length === 0, p.errors().join("\n"));
 console.log(`\n${pass} passed, ${fail} failed`);
 p.close();

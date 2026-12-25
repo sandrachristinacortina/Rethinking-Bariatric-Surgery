@@ -29,7 +29,7 @@ if (process.env.MOTION === "reduce") {
       if (u.startsWith("http")) { ext.add(u); continue; }
       if (u.startsWith("tel:") || u.startsWith("#")) { if (u.startsWith("#") && !h.includes(`id="${u.slice(1)}"`)) broken.push(f + " " + u); continue; }
       const [file, hash] = u.split("#");
-      if (!existsSync(ROOT + file)) broken.push(f + " " + u);
+      if (!existsSync(ROOT + file.replace(/\?v=[0-9a-f]{8}$/, ""))) broken.push(f + " " + u);
       else if (hash && !html(file).includes(`id="${hash}"`)) broken.push(f + " " + u);
     }
     for (const m of h.matchAll(/aria-(?:labelledby|describedby)="([^"]+)"/g)) for (const id of m[1].split(" ")) if (!h.includes(`id="${id}"`)) broken.push(f + " missing id " + id);
