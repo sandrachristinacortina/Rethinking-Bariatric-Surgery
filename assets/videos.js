@@ -71,10 +71,20 @@ window.RBS_VIDEOS = {
     },
     "surgery-treats-not-cures": {
       title: "Surgery Treats. It Does Not Cure.",
-      caption: "Why obesity care continues after surgery. About 45 seconds.",
-      available: false,
-      poster: false,
-      transcript: []
+      caption: "Why care continues after bariatric surgery. 60 seconds, no sound.",
+      available: true,
+      poster: true,
+      captions: false, // no sound, and all text is on screen, so no subtitles are shown
+      transcript: [
+        "Surgery Treats. It Does Not Cure. Why care continues after bariatric surgery.",
+        "Bariatric surgery is an effective treatment for obesity.",
+        "It is not a cure. Care continues.",
+        "Care after surgery includes: vitamins and minerals, bloodwork, medical follow-up.",
+        "Weight and health can change over time. Additional treatment, if needed. Some people benefit from obesity medication after surgery. Treatments can be used together when appropriate.",
+        "If weight-related health concerns return, more treatment may be needed. It is not a personal failure.",
+        "Surgery treats. It does not cure. Obesity is a chronic disease, and care continues.",
+        "General education. Not a substitute for individual medical advice."
+      ]
     }
   }
 };

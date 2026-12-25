@@ -124,6 +124,15 @@ The MSP box now also explains BC PharmaCare, in Dr. Cortina's wording: MSP cover
 
 The two manuals are several years old; confirm the figures still match current program advice.
 
+### Module 5 video
+
+The *Surgery Treats. It Does Not Cure.* video uses Module 5 wording. Points to check:
+
+- "Vitamins and minerals" is shown as part of care after surgery with no "lifelong" label, to match the reworded vitamin answer.
+- "Some people benefit from obesity medication after surgery. Treatments can be used together when appropriate." This is the page wording; guideline support for medication after surgery is thin (item 2 above).
+- "If weight-related health concerns return, more treatment may be needed. It is not a personal failure." Adapted from the page answer on weight regain.
+- The coloured line is a path of care over time. It is not a weight graph and has no axis or numbers.
+
 ## Claim-by-claim table
 
 | Module | Claim (as shown to patients) | Source | Source date | Checked | Qualifications | Status |

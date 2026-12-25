@@ -163,6 +163,8 @@ Narration below is an outline, not a final script. Final narration needs physici
 
 ## 5. `surgery-treats-not-cures`
 
+> **Status: produced.** The finished video runs 60 seconds and is silent with on-screen text. It follows the outline below: a path of care with markers for surgery, vitamins and minerals, bloodwork, medical follow-up and additional treatment if needed. Source: `animations/surgery-treats-not-cures/index.html`.
+
 - **Module:** 5, Understanding life after bariatric surgery
 - **Duration:** 45 seconds
 - **Learning objective:** The viewer understands that obesity care continues after surgery, and that needing further treatment is not a personal failure.
