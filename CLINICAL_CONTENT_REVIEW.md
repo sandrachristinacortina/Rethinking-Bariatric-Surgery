@@ -30,7 +30,7 @@
 | 13 | 7 | **Feedback for "I am still unsure".** The brief gave feedback for four of the five readiness options. The fifth was written to match: "Feeling unsure is reasonable. You do not need to make a decision now. Talking through your questions with your healthcare provider may help." | New wording. | Review. |
 | 14 | 1, 5 | **Module 1 feedback uses "Exactly."** for one option, as the brief specifies. Nothing is marked right or wrong, but this one reply affirms. | Tone. | Confirm. |
 | 15 | All | **Module lead-in sentences** under each title, and the short descriptions on the module cards, were written for this resource. | New wording. | Review. |
-| 16 | Landing | **Clinic phone number** (604 704 4057) and the drsandracortina.com link were carried over from the GLP-1 guide. | Confirm they apply here. | Confirm. |
+| 16 | Landing | **Clinic phone number.** The "Questions About Your Options?" card with the clinic phone number was removed from the landing page at Dr. Cortina's request. The drsandracortina.com link remains. | Resolved. | None. |
 
 ### Module 1 video (added after the first review pass)
 
