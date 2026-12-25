@@ -65,6 +65,15 @@ These numbers now appear on the Module 2 page (inside each procedure's section) 
 | Bypass | GLP-1 and PYY rise strongly after meals; ghrelin "is not lowered in the same way". Page adds that the stomach that makes ghrelin stays in the body. | Ahmed 2026 (sustained GLP-1 and PYY increases after bypass; durable ghrelin suppression after sleeve). Gu 2021 (fasting ghrelin lower after sleeve than bypass; increased after bypass). |
 | SADI-S | GLP-1 rises strongly after meals; ghrelin falls. Shown with "Newer procedure. Fewer studies so far." | One study only: Jimenez-Varas 2026 (31 SADI-S patients; "supraphysiological" GLP-1 responses; ghrelin suppressed after SADI-S). PYY is not mentioned for SADI-S because no source was checked. |
 
+**Absorption lines (added so the page does not suggest that hormones alone explain the difference in weight loss).** The two orientation manuals do not name any hormones for bypass or SADI-S. They explain those procedures through absorption, and that is what was added:
+
+| Procedure | Wording shown | Source |
+|---|---|---|
+| Bypass | "Less is absorbed. Food bypasses part of the small intestine." | Richmond manual: bypass "also reduces how much food you absorb by bypassing part of the small intestine". Victoria booklet: nutrients absorbed "will be much less too, due to the bypass of the first part of the small intestine". |
+| SADI-S | "Much less is absorbed. Food bypasses a long section of the small intestine, so fewer calories are absorbed." | Richmond manual: the diversion "reduces the amount of calories that can be absorbed". "Much less" (compared with bypass) follows the UHN sheet: "some malabsorption" for bypass, "significant malabsorption" for SADI. |
+
+What the manuals say about hormones: Richmond says the sleeve "causes favorable changes in gut hormones which help to suppress your appetite, improve the feeling of satiety"; Victoria says the sleeve "removes some of the hunger hormones produced in your stomach". Neither names GLP-1, PYY or ghrelin. Other hormones seen in the research search but not added: PYY after the related duodenal switch procedure (Elias 2022, 19 patients), and bile acid and FGF19 changes after SADI-S (Jimenez-Varas 2026).
+
 Points to decide:
 
 - **No ghrelin percentage is shown.** A specific percentage fall in ghrelin after sleeve gastrectomy was requested as an example. The meta-analyses checked report the fall as an effect size, not a percentage, and no source was found for a specific figure. If a figure and its source are supplied, it can be added to the page and video.
