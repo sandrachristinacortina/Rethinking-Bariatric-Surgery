@@ -102,6 +102,10 @@ The *Different Treatments. Overlapping Biology.* video uses the Module 3 page wo
 - The surgery tile says "Can increase the body's own GLP-1 after meals". The page says GLP-1 release "can increase after certain bariatric procedures". Module 2 now says GLP-1 does not rise after a sleeve, so "certain procedures" matters here; the video tile does not carry that qualifier.
 - The three extra changes shown for surgery are "Anatomical changes", "Other hormonal changes" and "Other metabolic changes", from the page sentence "Surgery produces additional anatomical, hormonal and metabolic changes that medications do not fully reproduce."
 
+### Module 4: BC PharmaCare note (added at Dr. Cortina's request)
+
+The MSP box now also explains BC PharmaCare, in Dr. Cortina's wording: MSP covers medically necessary hospital and physician services and covers bariatric surgery; BC PharmaCare is the public medication insurance program and "currently, it does not cover the cost of any obesity medications". The PharmaCare statement is time-sensitive and was not checked against the PharmaCare formulary; it should be re-checked whenever the page is reviewed.
+
 ## Claim-by-claim table
 
 | Module | Claim (as shown to patients) | Source | Source date | Checked | Qualifications | Status |

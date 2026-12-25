@@ -490,3 +490,4 @@ textarea {
 .proc-note { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.95rem; }
 @media (min-width: 40rem) { .proc-facts { grid-template-columns: 12rem 1fr; align-items: center; gap: 1.5rem; } }
 .proc-hormones li { padding-left: 0; } .proc-hormones li::before, .proc-hormones li::marker { content: none; display: none; }
+.answer > p + p { margin-top: 0.75rem; }
