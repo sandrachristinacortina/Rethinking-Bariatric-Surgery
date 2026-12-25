@@ -110,6 +110,20 @@ The MSP box now also explains BC PharmaCare, in Dr. Cortina's wording: MSP cover
 
 "Will I need vitamins for the rest of my life?" now begins "Depending on the surgery, you may need lifelong vitamin and mineral supplementation" in place of "Yes. Lifelong vitamin and mineral supplementation ... are important". Other places still state lifelong supplementation without the qualifier: the Module 3 comparison table ("Lifelong nutritional supplementation: Required after bariatric surgery"), the Module 5 key takeaway ("lifelong follow-up and nutritional care"), and the Module 7 concern option ("Lifelong vitamins and nutritional monitoring"). Decide whether these should be softened to match.
 
+### Module 5: recovery guide (added at Dr. Cortina's request)
+
+"How long does recovery take?" now gives a general guide, taken from the two attached program manuals (Richmond 2021, Victoria 2020). The original brief asked for no numbers unless verified; each item below is from the manuals.
+
+| Item shown | Richmond manual | Victoria booklet |
+|---|---|---|
+| Hospital stay usually 1 to 2 nights | Usually 1 night; about 2 nights for SADI-S or duodenal switch | 1 to 2 days |
+| Short walks within a day, every day | Short walks soon after surgery; at least 15 minutes daily within the first few days | Low-impact exercise such as short walks within 1 day |
+| No driving for at least 2 weeks, and not until off pain medication and pain free | "Driving is restricted for at least 2 weeks after surgery or until you are off of the pain medication and pain free" | Not stated |
+| No lifting over 10 pounds and no strenuous activity for 6 weeks | Avoid lifting more than 10 lbs for 6 weeks; no strenuous activity in the first 6 weeks | No lifting over 10 pounds for at least 6 weeks |
+| Desk work in about 2 to 4 weeks; physical labour or professional driving about 4 to 6 weeks | Most people return at 4 weeks; physical jobs or professional drivers may need 1 to 2 extra weeks | Desk jobs usually after 2 weeks; physical labour or professional driving 4 to 6 weeks |
+
+The two manuals are several years old; confirm the figures still match current program advice.
+
 ## Claim-by-claim table
 
 | Module | Claim (as shown to patients) | Source | Source date | Checked | Qualifications | Status |
