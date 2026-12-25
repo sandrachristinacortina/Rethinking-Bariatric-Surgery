@@ -106,6 +106,10 @@ The *Different Treatments. Overlapping Biology.* video uses the Module 3 page wo
 
 The MSP box now also explains BC PharmaCare, in Dr. Cortina's wording: MSP covers medically necessary hospital and physician services and covers bariatric surgery; BC PharmaCare is the public medication insurance program and "currently, it does not cover the cost of any obesity medications". The PharmaCare statement is time-sensitive and was not checked against the PharmaCare formulary; it should be re-checked whenever the page is reviewed.
 
+### Module 5: vitamin answer reworded (at Dr. Cortina's request)
+
+"Will I need vitamins for the rest of my life?" now begins "Depending on the surgery, you may need lifelong vitamin and mineral supplementation" in place of "Yes. Lifelong vitamin and mineral supplementation ... are important". Other places still state lifelong supplementation without the qualifier: the Module 3 comparison table ("Lifelong nutritional supplementation: Required after bariatric surgery"), the Module 5 key takeaway ("lifelong follow-up and nutritional care"), and the Module 7 concern option ("Lifelong vitamins and nutritional monitoring"). Decide whether these should be softened to match.
+
 ## Claim-by-claim table
 
 | Module | Claim (as shown to patients) | Source | Source date | Checked | Qualifications | Status |
