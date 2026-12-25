@@ -74,6 +74,19 @@ These numbers now appear on the Module 2 page (inside each procedure's section) 
 
 What the manuals say about hormones: Richmond says the sleeve "causes favorable changes in gut hormones which help to suppress your appetite, improve the feeling of satiety"; Victoria says the sleeve "removes some of the hunger hormones produced in your stomach". Neither names GLP-1, PYY or ghrelin. Other hormones seen in the research search but not added: PYY after the related duodenal switch procedure (Elias 2022, 19 patients), and bile acid and FGF19 changes after SADI-S (Jimenez-Varas 2026).
 
+**SADI-S hormones, second search (requested by Dr. Cortina).** Human studies that measured hormones after SADI-S, from PubMed abstracts:
+
+| Study | Size | Finding |
+|---|---|---|
+| Pereira 2019, Int J Obes, doi 10.1038/s41366-018-0282-z | 9 SADI-S vs 9 duodenal switch | After a test meal, SADI-S showed higher GLP-1, glucagon and insulin responses than duodenal switch. |
+| Guimaraes 2021, Obes Surg, doi 10.1007/s11695-021-05246-8 | 9 SADI-S, 20 bypass, 9 duodenal switch | "SADI-S and [long-limb bypass] seem to elicit similar post-prandial hormonal profiles." |
+| Lobato 2025, Int J Obes, doi 10.1038/s41366-025-01865-8 | 8 SADI-S | Meal-test GIP, GLP-1 and insulin profiles measured across four procedures. |
+| Jimenez-Varas 2026, Nutrients, doi 10.3390/nu18203398 | 31 SADI-S vs 37 bypass | "Supraphysiological" GLP-1 responses after both; ghrelin rose after bypass and was suppressed after SADI-S. |
+
+PYY after SADI-S was found only in rat studies (Mukorako 2022 and 2024) and, in people, after the related duodenal switch (Elias 2022). No human SADI-S study reporting PYY was found. The page and video therefore now say "Fullness hormones rise strongly after meals", name GLP-1 as the best studied, and say the pattern is similar to gastric bypass. PYY is not named for SADI-S. If you want PYY named, it can be added.
+
+**"Part of bariatric practice for more than 10 years"** was added at Dr. Cortina's request. Published one-to-three-year results for the procedure date from 2010 (Sanchez-Pernaute, PMID 20798995).
+
 Points to decide:
 
 - **No ghrelin percentage is shown.** A specific percentage fall in ghrelin after sleeve gastrectomy was requested as an example. The meta-analyses checked report the fall as an effect size, not a percentage, and no source was found for a specific figure. If a figure and its source are supplied, it can be added to the page and video.

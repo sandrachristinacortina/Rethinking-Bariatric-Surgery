@@ -45,7 +45,7 @@ window.RBS_VIDEOS = {
         "Roux-en-Y gastric bypass: a small pouch is joined to a lower part of the small intestine. The bypassed stomach stays in the body. Its digestive juices rejoin the food lower down.",
         "Gastric bypass, how it works: GLP-1 and PYY, fullness hormones, rise strongly after meals. Ghrelin, the hunger hormone, is not lowered in the same way. Less is absorbed: food bypasses part of the small intestine. 25 to 35% of body weight lost, on average.",
         "SADI-S: a sleeve, plus one new connection lower in the small intestine. Food bypasses a long section of intestine. Digestive juices join it further down.",
-        "SADI-S, how it works: GLP-1, a fullness hormone, rises strongly after meals. Ghrelin, the hunger hormone, falls. Much less is absorbed: food bypasses a long section of intestine. 30 to 40% of body weight lost, on average. Newer procedure. Fewer studies so far.",
+        "SADI-S, how it works: Fullness hormones rise strongly after meals: GLP-1, similar to gastric bypass. Ghrelin, the hunger hormone, falls. Much less is absorbed: food bypasses a long section of intestine. 30 to 40% of body weight lost, on average. A newer procedure, but part of bariatric practice for over 10 years.",
         "Different anatomy. Each one also changes the signals between gut and brain.",
         "A bariatric care team can explain which procedures a program offers.",
         "Weight-loss figures are averages. Individual results vary.",
