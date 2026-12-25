@@ -83,7 +83,7 @@ What the manuals say about hormones: Richmond says the sleeve "causes favorable 
 | Lobato 2025, Int J Obes, doi 10.1038/s41366-025-01865-8 | 8 SADI-S | Meal-test GIP, GLP-1 and insulin profiles measured across four procedures. |
 | Jimenez-Varas 2026, Nutrients, doi 10.3390/nu18203398 | 31 SADI-S vs 37 bypass | "Supraphysiological" GLP-1 responses after both; ghrelin rose after bypass and was suppressed after SADI-S. |
 
-PYY after SADI-S was found only in rat studies (Mukorako 2022 and 2024) and, in people, after the related duodenal switch (Elias 2022). No human SADI-S study reporting PYY was found. The page and video therefore now say "Fullness hormones rise strongly after meals", name GLP-1 as the best studied, and say the pattern is similar to gastric bypass. PYY is not named for SADI-S. If you want PYY named, it can be added.
+PYY after SADI-S was found only in rat studies (Mukorako 2022 and 2024) and, in people, after the related duodenal switch (Elias 2022). No human SADI-S study reporting PYY was found. The page and video therefore now say "Fullness hormones rise strongly after meals", name GLP-1 as the best studied, and say the pattern is similar to gastric bypass. PYY was then added for SADI-S on Dr. Cortina's instruction ("GLP-1 and PYY rise strongly after meals"); this rests on her clinical judgement, the rat studies and the duodenal switch study, not on a human SADI-S study.
 
 **"Part of bariatric practice for more than 10 years"** was added at Dr. Cortina's request. Published one-to-three-year results for the procedure date from 2010 (Sanchez-Pernaute, PMID 20798995).
 
